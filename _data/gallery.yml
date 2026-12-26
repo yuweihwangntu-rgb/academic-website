@@ -3,7 +3,7 @@
 # -----------------------------------------------------------------------------
 # To add a photo:
 #   1. Put the picture in assets/img/lab-life/ (JPG, at most about 1600 pixels
-#      on the long side; remove the location data first, or ask Claude to do it).
+#      on the long side; export a copy without location data first).
 #   2. Copy one block below (from "- file:" to "caption:") and change the values.
 #
 #   file      file name of the picture in assets/img/lab-life/

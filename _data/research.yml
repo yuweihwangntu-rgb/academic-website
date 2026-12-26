@@ -55,7 +55,7 @@ themes:
 
   - id: liquefaction-mitigation
     illus: mitigation
-    title: "Liquefaction mitigation: in‑ground structural walls, densification and drainage"
+    title: "Liquefaction mitigation: <span class=\"nowrap\">in-ground</span> structural walls, densification and drainage"
     short_title: "Liquefaction mitigation"
     one_liner: "Ground improvement designed for free-field conditions can reduce settlement yet increase tilt, and can change the response of an untreated neighboring building."
     summary:
@@ -83,7 +83,7 @@ themes:
     one_liner: "Probabilistic, energy-based and explainable models that estimate how much the ground and buildings settle, from a single site to a regional map."
     summary:
       - "Engineering practice can estimate reasonably well whether liquefaction will be triggered in the free field, but performance-based design needs the consequence: how much the ground and a building will settle. The group develops simplified models that link triggering analysis to engineering demand parameters."
-      - "These include probabilistic settlement models for low-rise buildings on shallow foundations, an energy-based framework that gives the full distribution of ground settlement for a given seismic demand, and Liq-EBM, an explainable machine learning model for triggering and ground settlement that has been applied to the Taipei Basin. Related work examines bidirectional shaking and the response spectrum at liquefied sites. Yu-Wei has also taken part in post-earthquake reconnaissance in Taiwan and Haiti and co-authored the resulting reconnaissance papers."
+      - "These include probabilistic settlement models for low-rise buildings on shallow foundations, an energy-based framework that gives the full distribution of ground settlement for a given seismic demand, and Liq-EBM, an explainable machine learning model for triggering and ground settlement that has been applied to the Taipei Basin. Related work examines bidirectional shaking and the response spectrum at liquefied sites. Yu-Wei has also taken part in reconnaissance after earthquakes in Taiwan and Haiti and co-authored the resulting reconnaissance papers."
     findings:
       - text: "A probabilistic energy-based framework, with its total model uncertainty calibrated against a database of 215 field case histories, classified liquefaction triggering with an overall accuracy of 83.3% and provides the full distribution of ground settlement for a given seismic demand."
         cite: "Hwang et al., 2027"
@@ -124,7 +124,7 @@ themes:
 
   - id: slopes-large-deformation
     illus: slopes
-    title: "Seismic slopes, landslide dams and large‑deformation modeling"
+    title: "Seismic slopes, landslide dams and <span class=\"nowrap\">large-deformation</span> modeling"
     short_title: "Seismic slopes and large deformation"
     one_liner: "How slopes deform during earthquakes, studied with finite element analysis, with work in progress on landslide deposits, natural dams and large-deformation modeling."
     summary:

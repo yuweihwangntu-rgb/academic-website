@@ -116,7 +116,7 @@ Lab Members 頁面的「Lab life」相簿由 `_data/gallery.yml` 控制，照片
 
 Teaching 頁面的「Soil Dynamics final project」區塊由 `_data/teaching.yml` 的 `project:` 控制，影片放在 `assets/video/`。
 
-1. 每段影片準備兩個檔案：MP4 影片（H.264 編碼，建議寬 1280 像素以內、每個檔案 10 MB 以下）和一張靜態封面圖（JPG）。手機原始檔帶有拍攝時間與地點，也可能錄到現場的談話，上傳前請先轉檔，並視需要移除聲音。
+1. 每段影片準備兩個檔案：MP4 影片（H.264 編碼，建議寬 1280 像素以內、每個檔案 10 MB 以下）和一張靜態封面圖（JPG）。手機原始檔帶有拍攝時間與地點，也可能錄到現場的談話，上傳前請先轉檔，並移除聲音（網站會在每段影片下方標示「no sound」）。
 2. 把兩個檔案上傳到 `assets/video/`。
 3. 在 `project:` 的 `videos:` 底下加一段：
 

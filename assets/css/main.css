@@ -517,6 +517,9 @@ a.chip:hover { border-color: var(--accent); color: var(--accent-ink); }
   .portrait-badge { width: 72px; height: 72px; left: auto; right: -20px; bottom: 18px; }
   .hero-portrait::before { inset: 18px -12px -12px 18px; }
 }
+@media (max-width: 350px) {
+  .portrait-badge { right: -8px; }
+}
 
 /* ---------- Stats strip ---------- */
 .stats {
@@ -943,7 +946,7 @@ sub, sup { line-height: 0; }
 .member-role { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 
 /* Alumni list */
-.alumni { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.alumni { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
 .alumnus {
   display: flex;
   align-items: center;
@@ -1084,6 +1087,10 @@ td.num { font-family: var(--font-mono); font-size: 0.86rem; color: var(--muted);
   /* keep the round buttons off the photo on narrow screens */
   .lightbox img { max-height: calc(94vh - 150px); }
   .lightbox-prev, .lightbox-next { top: auto; bottom: 14px; transform: none; }
+}
+@media (min-width: 901px) {
+  /* leave room for the round buttons beside the photo */
+  .lightbox { max-width: min(calc(100vw - 136px), 1180px); }
 }
 
 /* ---------- Teaching ---------- */
