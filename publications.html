@@ -1,0 +1,73 @@
+---
+title: Publications
+nav_id: publications
+permalink: /publications.html
+description: "Journal articles and conference papers by Yu-Wei Hwang and the Geohazard and GeoAI Research Lab, National Taiwan University, with DOI links."
+---
+{%- assign pubs = site.data.publications -%}
+{%- assign lead = pubs.journal | where: "lead", true -%}
+
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Publications</p>
+    <h1>Journal articles and conference papers</h1>
+    <p class="lead">{{ pubs.journal.size }} peer-reviewed journal articles and {{ pubs.conference.size }} conference papers. {{ lead.size }} of the journal articles were written as first or corresponding author. Titles link to the publisher's page through the DOI.</p>
+  </div>
+  <div class="hero-wave">{% include seismogram.html %}</div>
+</section>
+
+<section class="section">
+  <div class="container" data-pubs>
+    <div class="pub-toolbar no-print" role="search" aria-label="Filter publications">
+      <label class="search-field">
+        <span class="visually-hidden">Search publications by title, author, journal or year</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="pub-search" placeholder="Search title, author, journal, year" autocomplete="off">
+      </label>
+      <div class="seg" role="group" aria-label="Publication type">
+        <button type="button" data-pub-type="all" aria-pressed="true">All</button>
+        <button type="button" data-pub-type="journal" aria-pressed="false">Journal</button>
+        <button type="button" data-pub-type="conference" aria-pressed="false">Conference</button>
+      </div>
+      <label class="check"><input type="checkbox" id="pub-lead"> First or corresponding author</label>
+      <span class="pub-count" id="pub-count" aria-live="polite"></span>
+    </div>
+
+    <ul class="legend">
+      <li><span class="dot lead" aria-hidden="true"></span> Y.-W. Hwang is first or corresponding author</li>
+      <li><strong>*</strong> Y.-W. Hwang is corresponding author (journal articles)</li>
+    </ul>
+
+    <div class="pub-section" id="journal-articles">
+      <h2>Journal articles</h2>
+      {%- assign by_year = pubs.journal | group_by: "year" | sort: "name" | reverse %}
+      {%- for g in by_year %}
+      <div class="pub-group">
+        <h3 class="pub-year">{{ g.name }} <small>{{ g.items.size }} {% if g.items.size == 1 %}article{% else %}articles{% endif %}</small></h3>
+        <ol class="pub-list">
+          {%- for pub in g.items %}
+          {% include pub.html pub=pub type="journal" h="h4" %}
+          {%- endfor %}
+        </ol>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <div class="pub-section" id="conference-papers" style="margin-top:clamp(48px,6vw,80px)">
+      <h2>Conference papers</h2>
+      {%- assign by_year_c = pubs.conference | group_by: "year" | sort: "name" | reverse %}
+      {%- for g in by_year_c %}
+      <div class="pub-group">
+        <h3 class="pub-year">{{ g.name }} <small>{{ g.items.size }} {% if g.items.size == 1 %}paper{% else %}papers{% endif %}</small></h3>
+        <ol class="pub-list">
+          {%- for pub in g.items %}
+          {% include pub.html pub=pub type="conference" h="h4" %}
+          {%- endfor %}
+        </ol>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <p class="pub-empty" id="pub-empty" hidden>No publications match the current filters.</p>
+  </div>
+</section>

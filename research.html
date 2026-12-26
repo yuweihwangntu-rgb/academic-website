@@ -1,0 +1,142 @@
+---
+title: Research
+nav_id: research
+permalink: /research.html
+description: "Research themes of the Geohazard and GeoAI Research Lab: seismic interaction of building clusters on liquefiable ground, liquefaction mitigation, liquefaction consequences, offshore wind turbine foundations, seismic slopes, and scientific machine learning."
+---
+{%- assign r = site.data.research -%}
+{%- assign all_pubs = site.data.publications.journal | concat: site.data.publications.conference -%}
+
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Research</p>
+    <h1>{{ r.headline }}</h1>
+    {%- for para in r.overview %}
+    <p class="lead">{{ para }}</p>
+    {%- endfor %}
+    <ul class="chips" style="margin-top:1.6rem" aria-label="Research themes">
+      {%- for t in r.themes %}
+      <li><a class="chip" href="#{{ t.id }}">{{ t.short_title | default: t.title }}</a></li>
+      {%- endfor %}
+      <li><a class="chip" href="#ongoing">Ongoing directions</a></li>
+    </ul>
+  </div>
+  <div class="hero-wave">{% include seismogram.html %}</div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Approach</p>
+        <h2>Three capabilities that support one another</h2>
+      </div>
+    </div>
+    <div class="grid grid-3 approach">
+      {%- for a in r.approach %}
+      <div class="card"><div class="card-body"><h3>{{ a.title }}</h3><p>{{ a.text }}</p></div></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {%- for t in r.themes %}
+    <article class="theme" id="{{ t.id }}">
+      <div class="theme-figure">
+        {%- assign f = 'illus/' | append: t.illus | append: '.svg' -%}
+        {% include {{ f }} %}
+      </div>
+      <div class="theme-text">
+        <span class="theme-number">Theme {{ forloop.index | prepend: '0' }}</span>
+        <h2>{{ t.title }}</h2>
+        {%- for para in t.summary %}
+        <p class="theme-summary">{{ para }}</p>
+        {%- endfor %}
+
+        {%- if t.findings %}
+        <h3>Selected findings</h3>
+        <ul class="findings">
+          {%- for fnd in t.findings %}
+          <li>{{ fnd.text }}{% if fnd.cite %} <cite>({% if fnd.pub %}<a href="publications.html#{{ fnd.pub }}">{{ fnd.cite }}</a>{% else %}{{ fnd.cite }}{% endif %})</cite>{% endif %}</li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+
+        {%- if t.pubs %}
+        <h3>Related publications</h3>
+        <ul class="chips">
+          {%- for key in t.pubs %}
+          {%- assign match = all_pubs | where: "key", key | first %}
+          {%- if match %}
+          <li><a class="chip" href="publications.html#{{ key }}" title="{{ match.title | strip_html | escape }}">{{ match.short | default: match.key }}</a></li>
+          {%- endif %}
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section-alt" id="ongoing">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Ongoing directions</p>
+        <h2>What the group is working on now</h2>
+      </div>
+      <p>{{ r.ongoing_intro }}</p>
+    </div>
+    <div class="grid grid-3">
+      {%- for o in r.ongoing %}
+      <div class="card"><div class="card-body">
+        {%- if o.area %}<p class="card-kicker">{{ o.area }}</p>{% endif %}
+        <h3>{{ o.title }}</h3>
+        <p>{{ o.text }}</p>
+      </div></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="methods">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Methods and facilities</p>
+      <h2>Tools we use</h2>
+      <p class="muted">{{ r.methods_intro }}</p>
+    </div>
+    <ul class="plain-list">
+      {%- for m in r.methods %}
+      <li><strong>{{ m.title }}</strong><span>{{ m.text }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="panel">
+      <div class="panel-grid">
+        <div>
+          <p class="eyebrow">Funding and collaboration</p>
+          <h2>Supported by public research grants</h2>
+          <p>{{ r.funding_text }}</p>
+          <div class="panel-actions">
+            <a class="btn btn-light" href="cv.html#grants">Research grants <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-outline-light" href="publications.html">Publications</a>
+          </div>
+        </div>
+        <ul class="panel-list">
+          {%- for c in r.collaborations %}
+          <li><strong>{{ c.title }}</strong>{{ c.text }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="hero-wave">{% include seismogram.html %}</div>
+    </div>
+  </div>
+</section>

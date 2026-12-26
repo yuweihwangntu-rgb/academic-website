@@ -1,0 +1,29 @@
+<svg class="illus" viewBox="0 0 320 200" role="img" aria-label="A building on liquefiable ground protected by in-ground structural walls, with vertical drains and a densified zone beside the foundation.">
+  <defs>
+    <pattern id="il-dots-mit" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.1"/><circle cx="10" cy="9" r="0.9"/></pattern>
+    <pattern id="il-hatch-mit" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke-width="1.600" class="il-blue-stroke"/></pattern>
+    <marker id="il-ar-mit" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="il-blue-stroke"/></marker>
+  </defs>
+  <path class="il-soil-crust" d="M0 96H320V112H0Z"/>
+  <path class="il-soil-a" d="M0 112H320V170H0Z"/>
+  <path class="il-dots" fill="url(#il-dots-mit)" d="M0 112H320V170H0Z"/>
+  <path class="il-soil-b" d="M0 170H320V200H0Z"/>
+  <rect x="196" y="100" width="46" height="70" fill="url(#il-hatch-mit)" opacity="0.550"/>
+  <g class="il-line">
+    <rect class="il-face" x="112" y="26" width="72" height="62" rx="1.500"/>
+    <path d="M112 46H184M112 66H184M136 26V88M160 26V88"/>
+    <rect class="il-solid" x="100" y="88" width="96" height="10" rx="1.500"/>
+    <path d="M0 96H100M196 96H320"/>
+  </g>
+  <g class="il-wall">
+    <rect x="96" y="98" width="7" height="80"/>
+    <rect x="144.500" y="98" width="7" height="80"/>
+    <rect x="193" y="98" width="7" height="80"/>
+  </g>
+  <g class="il-blue-stroke" fill="none" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 6">
+    <path d="M30 168V104"/><path d="M56 168V104"/><path d="M266 168V104"/><path d="M292 168V104"/>
+  </g>
+  <g class="il-blue-stroke" fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M30 100V84" marker-end="url(#il-ar-mit)"/><path d="M56 100V84" marker-end="url(#il-ar-mit)"/><path d="M266 100V84" marker-end="url(#il-ar-mit)"/><path d="M292 100V84" marker-end="url(#il-ar-mit)"/>
+  </g>
+</svg>

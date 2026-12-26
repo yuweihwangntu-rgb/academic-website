@@ -1,0 +1,119 @@
+---
+title: Teaching
+nav_id: teaching
+permalink: /teaching.html
+description: "Courses taught by Yu-Wei Hwang at National Taiwan University, including Soil Mechanics, Soil Dynamics, and Experimental and Computational Soil Mechanics, and open interactive web applications for teaching."
+---
+{%- assign t = site.data.teaching -%}
+
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Teaching</p>
+    <h1>Courses and teaching tools</h1>
+    <p class="lead">{{ t.intro }}</p>
+  </div>
+  <div class="hero-wave">{% include seismogram.html %}</div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Courses</p>
+        <h2>Courses at National Taiwan University</h2>
+      </div>
+    </div>
+    <div class="grid grid-2">
+      {%- for c in t.courses %}
+      <article class="card course">
+        <div class="course-meta">
+          <span class="tag">{{ c.level }}</span>
+          {%- if c.language %}<span class="tag tag-accent">{{ c.language }}</span>{% endif %}
+          {%- if c.co_taught %}<span class="tag">Co-taught</span>{% endif %}
+        </div>
+        <h3>{{ c.name }}</h3>
+        <p>{{ c.description }}</p>
+        {%- if c.terms %}<p class="muted mono" style="margin-top:.9em">{{ c.terms }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    {%- if t.other_courses %}
+    <ul class="other-courses" aria-label="Other courses">
+      {%- for c in t.other_courses %}
+      <li><strong>{{ c.name }}</strong><span>{{ c.note }}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</section>
+
+{%- if t.project and t.project.videos and t.project.videos.size > 0 %}
+<section class="section section-alt" id="project">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ t.project.eyebrow }}</p>
+        <h2>{{ t.project.title }}</h2>
+      </div>
+      {%- if t.project.text %}
+      <p>{{ t.project.text }}</p>
+      {%- endif %}
+    </div>
+    <div class="clips">
+      {%- for v in t.project.videos %}
+      {%- assign ratio = v.width | times: 1.0 | divided_by: v.height | round: 3 %}
+      <figure class="clip{% if v.height > v.width %} is-portrait{% endif %}" style="--ar: {{ ratio }}">
+        <video controls playsinline preload="none" poster="assets/video/{{ v.poster }}" width="{{ v.width }}" height="{{ v.height }}" aria-label="{{ v.alt | escape }}">
+          <source src="assets/video/{{ v.file }}" type="video/mp4">
+          <a href="assets/video/{{ v.file }}">Download this video</a>
+        </video>
+        <figcaption>{{ v.caption }}{% if v.length %} <span class="clip-meta">{{ v.length }} · no sound</span>{% endif %}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="section" id="tools">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Open teaching tools</p>
+      <h2>Interactive web applications</h2>
+      <p>{{ t.tools_intro }}</p>
+      {%- if t.tools_link and t.tools_link != '' %}
+      <p style="margin-top:1.2rem"><a class="btn btn-ghost" href="{{ t.tools_link }}" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Browse on GitHub</a></p>
+      {%- endif %}
+    </div>
+    <div>
+      {%- for tool in t.tools %}
+      <div class="tool">
+        <div>
+          <h3>{{ tool.name }}</h3>
+          <p>{{ tool.description }}</p>
+        </div>
+        <div class="tool-links">
+          <span class="tag">{{ tool.course }}</span>
+          {%- if tool.url %}<a class="chip" href="{{ tool.url }}" rel="noopener" aria-label="Open {{ tool.name | escape }}">Open</a>{% endif %}
+          {%- if tool.repo %}<a class="chip" href="{{ tool.repo }}" rel="noopener" aria-label="Code for {{ tool.name | escape }}">Code</a>{% endif %}
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Beyond the classroom</p>
+      <h2>Short courses and outreach</h2>
+      <p class="muted">{{ t.outreach_intro }}</p>
+    </div>
+    <ul class="plain-list">
+      {%- for o in t.outreach %}
+      <li><strong>{{ o.title }}</strong><span>{{ o.text }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

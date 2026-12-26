@@ -1,0 +1,87 @@
+{%- comment -%}
+  Base layout for every page.
+  "base" is the path prefix for links. All pages sit in the site root, so it is empty,
+  except on the 404 page, which GitHub may serve from any address.
+{%- endcomment -%}
+{%- if page.absolute_paths -%}{%- assign base = site.baseurl | append: '/' -%}{%- else -%}{%- assign base = '' -%}{%- endif -%}
+{%- assign p = site.data.profile -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <meta name="author" content="{{ p.name }}">
+  {%- if page.sitemap == false %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }} · {{ site.tagline }}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.tagline }}{% endif %}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/social-card.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="{{ base }}favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ base }}assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="{{ base }}assets/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#082138">
+
+  <link rel="preload" href="{{ base }}assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ base }}assets/fonts/source-serif-4-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ base }}assets/css/main.css">
+  <noscript><style>@media (max-width:980px){.site-header{position:static}.header-inner{flex-wrap:wrap}.site-nav{display:block;position:static;flex-basis:100%;padding:0 0 8px;border:0;box-shadow:none}.nav-toggle{display:none}}#theme-toggle,.pub-toolbar,[data-copy]{display:none!important}</style></noscript>
+  <script>
+    // Apply the saved or system colour theme before the page paints.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  {%- if page.nav_id == 'home' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ p.name | jsonify }},
+    "alternateName": {{ p.name_zh | jsonify }},
+    "jobTitle": {{ p.title | jsonify }},
+    "email": {{ p.email | prepend: 'mailto:' | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ '/assets/img/yu-wei-hwang-1000.jpg' | absolute_url | jsonify }},
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "National Taiwan University",
+      "department": { "@type": "Organization", "name": "Department of Civil Engineering" }
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Colorado Boulder" },
+      { "@type": "CollegeOrUniversity", "name": "National Taiwan University" }
+    ],
+    "knowsAbout": {{ p.interests | jsonify }}{% assign same = '' | split: '' %}{% for l in p.links %}{% if l.url and l.url != '' %}{% assign same = same | push: l.url %}{% endif %}{% endfor %}{% if same.size > 0 %},
+    "sameAs": {{ same | jsonify }}{% endif %}
+  }
+  </script>
+  {%- endif %}
+</head>
+<body class="page-{{ page.nav_id | default: 'page' }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include icons.html %}
+  {% include header.html base=base %}
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  {% include footer.html base=base %}
+  <script src="{{ base }}assets/js/main.js" defer></script>
+</body>
+</html>

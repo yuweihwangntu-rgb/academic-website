@@ -1,0 +1,31 @@
+{%- assign base = include.base -%}
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="{{ base }}{{ site.home_href | default: './' }}" aria-label="{{ site.title }}, {{ site.tagline }}: home">
+      <img class="brand-logo" src="{{ base }}assets/img/lab-logo-96.png" srcset="{{ base }}assets/img/lab-logo-96.png 1x, {{ base }}assets/img/lab-logo-192.png 2x" width="44" height="44" alt="">
+      <span class="brand-text">
+        <span class="brand-name">{{ site.title }}</span>
+        <span class="brand-lab">{{ site.tagline }}</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        {%- for item in site.data.navigation %}
+        <li><a href="{{ base }}{% if item.id == 'home' %}{{ site.home_href | default: './' }}{% else %}{{ item.url }}{% endif %}"{% if page.nav_id == item.id %} aria-current="page"{% endif %}>{{ item.label | default: item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light / dark theme">
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

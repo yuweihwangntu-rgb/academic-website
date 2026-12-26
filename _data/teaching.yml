@@ -1,0 +1,134 @@
+# =============================================================================
+# TEACHING page
+# -----------------------------------------------------------------------------
+# courses        shown as cards
+# other_courses  shown as a short list
+# project        short videos from a course project (files in assets/video/)
+# tools          interactive web applications ("url" = live page, "repo" = code)
+# =============================================================================
+
+intro: "Courses at National Taiwan University range from the required undergraduate course in soil mechanics to graduate courses that combine laboratory testing with computation. Each course ties theory to something students can run, measure or build themselves."
+
+courses:
+  - name: "Soil Mechanics"
+    level: "Undergraduate, required"
+    language: "Chinese 2025 · English 2026"
+    description: "Organized around the effective stress principle, the course covers soil classification and compaction, seepage, stress distribution, consolidation and shear strength. It ends with a finite element exercise and a final report in which students compare numerical and laboratory results."
+    terms: "Spring 2025 · Spring 2026"
+
+  - name: "Soil Dynamics"
+    level: "Senior undergraduate and graduate"
+    language: "Taught in English"
+    description: "Starts from vibration and wave propagation theory, continues with dynamic soil properties, liquefaction and seismic slope response, and ends with an experimental project on a small shaking table built for the course, in which students take measurements with smartphones and video."
+    terms: "Fall 2024 · Fall 2025 · Fall 2026"
+
+  - name: "Experimental and Computational Soil Mechanics"
+    level: "Graduate"
+    language: "In Chinese, English materials"
+    description: "Student groups carry out weekly laboratory tests, from index properties to direct shear, oedometer and triaxial tests, and feed the measured parameters into computational projects: a discrete element simulation, the seismic response of a clay slope, and simulation of centrifuge tests on liquefiable sloping ground."
+    terms: "Fall 2026 (new course)"
+
+  - name: "Geotechnical Engineering Seminar"
+    level: "Graduate, required"
+    description: "Speakers from academia, consulting firms and the energy industry present current practice, and students review papers related to their research in order to define their thesis topics early."
+    terms: "Spring 2025"
+
+  - name: "Civil Engineering Design Practice"
+    level: "Undergraduate, required"
+    co_taught: true
+    description: "A deep-excavation case study. Excavation site visits, a laboratory visit and numerical analyses let students compare field conditions, model assumptions and computed results."
+    terms: "Spring 2026"
+
+other_courses:
+  - name: "Engineering Materials and Soil Mechanics Laboratory"
+    note: "Undergraduate, required, co-taught"
+  - name: "Conceptual Design in Civil Engineering"
+    note: "First-year undergraduate, required, co-taught"
+  - name: "Geotechnical Case Studies"
+    note: "Executive Master's Program, co-taught"
+  - name: "Numerical Analysis in Geotechnical Engineering"
+    note: "Executive Master's Program, co-taught"
+
+# Videos from the Soil Dynamics final project. To hide the whole block, delete
+# everything under "videos:". Each video needs an .mp4 file and a still image
+# (poster) in assets/video/, and its width and height in pixels.
+project:
+  eyebrow: "In the laboratory"
+  title: "Soil Dynamics final project"
+  text: "The course ends with an experimental project on a small shaking table built for the course. Students run model tests on saturated sand and record them with smartphones and video."
+  videos:
+    - file: "shaking-table-project-1.mp4"
+      poster: "shaking-table-project-1.jpg"
+      width: 1280
+      height: 720
+      length: "35 s"
+      alt: "Video: a clear box of saturated sand with a model block shakes on a small shaking table in the laboratory."
+      caption: "A model block in saturated sand on the shaking table."
+    - file: "shaking-table-project-2.mp4"
+      poster: "shaking-table-project-2.jpg"
+      width: 576
+      height: 1024
+      length: "24 s"
+      alt: "Video: a three-story model frame standing on saturated sand shakes on the shaking table while smartphones record it."
+      caption: "A model building on saturated sand, recorded with smartphones."
+
+tools_intro: "These browser-based applications were written for in-class exercises. They run in a web browser with nothing to install, and they are openly available online."
+tools_link: ""
+
+tools:
+  - name: "Permeability Lab Challenge"
+    course: "Soil Mechanics"
+    description: "Build a layered soil profile, then run falling-head and constant-head tests to determine its vertical and horizontal permeability."
+    url: "https://yuweihwangntu-rgb.github.io/soil-mechanics-game/"
+    repo: "https://github.com/yuweihwangntu-rgb/soil-mechanics-game"
+
+  - name: "Mohr's Circle Explorer"
+    course: "Soil Mechanics"
+    description: "An interactive Mohr's circle for exploring stress transformation on an inclined plane and principal stresses."
+    url: "https://yuweihwangntu-rgb.github.io/mohrs-circle/"
+    repo: "https://github.com/yuweihwangntu-rgb/mohrs-circle"
+
+  - name: "FEM Teaching Lab: Seepage under a Weir"
+    course: "Soil Mechanics"
+    description: "A step-by-step finite element simulation of two-dimensional steady seepage: geometry, mesh, head field, flow and uplift, and piping."
+    url: "https://yuweihwangntu-rgb.github.io/fem-seepage-demo/"
+    repo: "https://github.com/yuweihwangntu-rgb/fem-seepage-demo"
+
+  - name: "FEM Teaching Lab: Embankment on Soil"
+    course: "Soil Mechanics"
+    description: "A plane strain finite element analysis of the ground beneath an embankment load, with linear elastic and Mohr-Coulomb soil models and an element test panel."
+    url: "https://yuweihwangntu-rgb.github.io/fem-embankment-demo/"
+    repo: "https://github.com/yuweihwangntu-rgb/fem-embankment-demo"
+
+  - name: "Mataian Super-Embankment Design Challenge"
+    course: "Soil Mechanics"
+    description: "A design exercise on the settlement of a large embankment."
+    url: "https://yuweihwangntu-rgb.github.io/mataian_embankment_settlement/"
+    repo: "https://github.com/yuweihwangntu-rgb/mataian_embankment_settlement"
+
+  - name: "1D Wave Propagation"
+    course: "Soil Dynamics"
+    description: "The one-dimensional wave equation in motion: wavelength, wave velocity, particle velocity, travelling and standing waves."
+    url: "https://yuweihwangntu-rgb.github.io/1DWaveDemo/"
+    repo: "https://github.com/yuweihwangntu-rgb/1DWaveDemo"
+
+  - name: "2D Site Response and Soil-Structure Interaction"
+    course: "Soil Dynamics"
+    description: "A plane strain, nonlinear finite element model of a layered deposit carrying a frame building. Change the ground, the building or the shaking, and watch where the motion is amplified."
+    url: "https://yuweihwangntu-rgb.github.io/soil-dynamics-ssi/"
+    repo: "https://github.com/yuweihwangntu-rgb/soil-dynamics-ssi"
+
+  - name: "DEM Cyclic Direct Simple Shear"
+    course: "Soil Dynamics"
+    description: "A discrete element simulation of cyclic direct simple shear tests on dry sand, including liquefaction of loose sand under constant volume. Interface in Chinese."
+    url: "https://yuweihwangntu-rgb.github.io/DEM-DSS/"
+    repo: "https://github.com/yuweihwangntu-rgb/DEM-DSS"
+
+outreach_intro: "Teaching also happens outside the university, with engineers, local governments and international participants."
+outreach:
+  - title: "International training course"
+    text: "Lecturer in the International Training Course on Geo-Disaster Risk Reduction and Resilience (2023)."
+  - title: "Public lectures on soil liquefaction"
+    text: "Lectures on liquefaction countermeasures and liquefaction-resistant design for Miaoli County (2023) and Hsinchu City (2024)."
+  - title: "International advanced school"
+    text: "Invited lecture at the International Advanced School on Soil Structure Interaction in OpenSees, Assisi (2024)."

@@ -1,0 +1,27 @@
+<svg class="illus" viewBox="0 0 320 200" role="img" aria-label="A soil profile with a penetration-resistance log on the left leads to a regional hazard map on the right, shaded from low to high expected settlement.">
+  <defs>
+    <pattern id="il-dots-cons" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.1"/><circle cx="10" cy="9" r="0.9"/></pattern>
+    <marker id="il-ar-cons" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="il-ink-stroke"/></marker>
+  </defs>
+  <g>
+    <rect class="il-soil-crust" x="26" y="24" width="64" height="30"/>
+    <rect class="il-soil-a" x="26" y="54" width="64" height="62"/>
+    <rect class="il-dots" fill="url(#il-dots-cons)" x="26" y="54" width="64" height="62"/>
+    <rect class="il-soil-b" x="26" y="116" width="64" height="60"/>
+    <rect class="il-line" fill="none" x="26" y="24" width="64" height="152" rx="1.500"/>
+    <path class="il-line" d="M26 54H90M26 116H90"/>
+    <path class="il-blue-stroke" fill="none" stroke-width="2" d="M14 44H34M18 48H30M21 52H27"/>
+    <path class="il-accent-stroke" fill="none" stroke-width="2.400" stroke-linejoin="round" stroke-linecap="round" d="M52 28V50H44V74H40V98H47V116H66V140H72V172"/>
+  </g>
+  <path class="il-ink-stroke" fill="none" stroke-width="2" stroke-linecap="round" d="M104 100H134" marker-end="url(#il-ar-cons)"/>
+  <g transform="translate(150 30)">
+    <g class="il-map">
+      <rect class="m1" x="0" y="0" width="28" height="28"/><rect class="m1" x="30" y="0" width="28" height="28"/><rect class="m2" x="60" y="0" width="28" height="28"/><rect class="m1" x="90" y="0" width="28" height="28"/><rect class="m0" x="120" y="0" width="28" height="28"/>
+      <rect class="m1" x="0" y="30" width="28" height="28"/><rect class="m2" x="30" y="30" width="28" height="28"/><rect class="m3" x="60" y="30" width="28" height="28"/><rect class="m2" x="90" y="30" width="28" height="28"/><rect class="m1" x="120" y="30" width="28" height="28"/>
+      <rect class="m2" x="0" y="60" width="28" height="28"/><rect class="m3" x="30" y="60" width="28" height="28"/><rect class="m3" x="60" y="60" width="28" height="28"/><rect class="m2" x="90" y="60" width="28" height="28"/><rect class="m0" x="120" y="60" width="28" height="28"/>
+      <rect class="m1" x="0" y="90" width="28" height="28"/><rect class="m2" x="30" y="90" width="28" height="28"/><rect class="m2" x="60" y="90" width="28" height="28"/><rect class="m1" x="90" y="90" width="28" height="28"/><rect class="m0" x="120" y="90" width="28" height="28"/>
+      <rect class="m0" x="0" y="120" width="28" height="28"/><rect class="m1" x="30" y="120" width="28" height="28"/><rect class="m1" x="60" y="120" width="28" height="28"/><rect class="m0" x="90" y="120" width="28" height="28"/><rect class="m0" x="120" y="120" width="28" height="28"/>
+    </g>
+    <path class="il-blue-stroke" fill="none" stroke-width="2.400" stroke-linecap="round" d="M-4 132C28 120 36 96 62 86S110 40 152 18"/>
+  </g>
+</svg>

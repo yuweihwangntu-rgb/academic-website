@@ -1,0 +1,114 @@
+---
+title: Curriculum Vitae
+nav_id: cv
+permalink: /cv.html
+description: "Curriculum vitae of Yu-Wei Hwang, Assistant Professor of Geotechnical Engineering at National Taiwan University: education, appointments, awards, professional service, invited talks and research grants."
+---
+{%- assign p = site.data.profile -%}
+{%- assign cv = site.data.cv -%}
+
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Curriculum vitae</p>
+    <h1>{{ p.name }} <span class="muted" lang="zh-Hant" style="font-size:.5em;font-weight:500">{{ p.name_zh }}</span></h1>
+    <p class="lead">{{ p.title }} of {{ p.field }}, {{ p.department }}, {{ p.university }}</p>
+    <p class="print-only">{{ p.email }}{% for l in p.links %}{% if l.id == 'orcid' and l.url and l.url != '' %} · ORCID {{ l.url | remove: 'https://orcid.org/' }}{% endif %}{% endfor %}{% if site.url and site.url != '' %} · {{ '/' | absolute_url }}{% endif %}</p>
+    <p class="no-print" style="margin-top:1.4rem"><button class="btn btn-ghost" type="button" data-print hidden><svg class="icon" aria-hidden="true"><use href="#i-print"/></svg>Print or save as PDF</button></p>
+  </div>
+  <div class="hero-wave">{% include seismogram.html %}</div>
+</section>
+
+<section class="section">
+  <div class="container cv-layout">
+    <nav class="cv-toc no-print" aria-label="Sections of this page">
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#appointments">Appointments</a></li>
+        <li><a href="#awards">Honors and awards</a></li>
+        <li><a href="#service">Professional service</a></li>
+        <li><a href="#talks">Invited talks</a></li>
+        <li><a href="#grants">Research grants</a></li>
+        <li><a href="#reconnaissance">Reconnaissance</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <section class="cv-section" id="interests">
+        <h2>Research interests</h2>
+        <ul class="chips" style="margin-top:16px">
+          {%- for i in p.interests %}<li class="chip">{{ i }}</li>{% endfor %}
+        </ul>
+      </section>
+
+      <section class="cv-section" id="education">
+        <h2>Education</h2>
+        <ul class="cv-list">
+          {%- for e in cv.education %}
+          <li class="cv-item"><span class="cv-when">{{ e.when }}</span><div class="cv-what"><strong>{{ e.degree }}</strong><span>{{ e.institution }}</span></div></li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <section class="cv-section" id="appointments">
+        <h2>Appointments</h2>
+        <ul class="cv-list">
+          {%- for e in cv.positions %}
+          <li class="cv-item"><span class="cv-when">{{ e.when }}</span><div class="cv-what"><strong>{{ e.title }}</strong><span>{{ e.organization }}</span></div></li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <section class="cv-section" id="awards">
+        <h2>Honors and awards</h2>
+        <ul class="cv-list">
+          {%- for a in cv.awards %}
+          <li class="cv-item"><span class="cv-when">{{ a.when }}</span><div class="cv-what"><strong>{{ a.title }}</strong><span>{{ a.organization }}</span>{% if a.detail %}<span class="cv-detail">{{ a.detail }}</span>{% endif %}</div></li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <section class="cv-section" id="service">
+        <h2>Professional service</h2>
+        <ul class="cv-list">
+          {%- for s in cv.service %}
+          <li class="cv-item"><span class="cv-when">{{ s.when }}</span><div class="cv-what"><strong>{{ s.role }}</strong><span>{{ s.organization }}</span></div></li>
+          {%- endfor %}
+        </ul>
+        {%- if cv.reviewing %}
+        <p style="margin-top:1.2rem"><strong>Journal reviewer for</strong> {{ cv.reviewing | join: ', ' }}.</p>
+        {%- endif %}
+        {%- if cv.memberships %}
+        <p><strong>Member of</strong> {{ cv.memberships | join: ', ' }}.</p>
+        {%- endif %}
+      </section>
+
+      <section class="cv-section" id="talks">
+        <h2>Invited talks and lectures</h2>
+        <ul class="cv-list">
+          {%- for t in cv.talks %}
+          <li class="cv-item"><span class="cv-when">{{ t.when }}</span><div class="cv-what"><strong>{{ t.title }}</strong><span>{{ t.event }}{% if t.location %}, {{ t.location }}{% endif %}</span></div></li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <section class="cv-section" id="grants">
+        <h2>Research grants</h2>
+        <ul class="cv-list">
+          {%- for g in cv.grants %}
+          <li class="cv-item"><span class="cv-when">{{ g.when }}</span><div class="cv-what"><strong>{{ g.title }}</strong><span>{{ g.role }} · {{ g.funder }}</span>{% if g.number %}<span class="cv-detail mono">{{ g.number }}</span>{% endif %}</div></li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <section class="cv-section" id="reconnaissance">
+        <h2>Post-earthquake reconnaissance</h2>
+        <ul class="cv-list">
+          {%- for r in cv.reconnaissance %}
+          <li class="cv-item"><span class="cv-when">{{ r.when }}</span><div class="cv-what"><strong>{{ r.event }}</strong>{% if r.pub %}<span class="no-print"><a href="publications.html#{{ r.pub }}" aria-label="Related paper: {{ r.event | strip_html | escape }}">Related paper</a></span>{% endif %}</div></li>
+          {%- endfor %}
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,77 @@
+# =============================================================================
+# LAB LIFE photos (shown on the Lab Members page)
+# -----------------------------------------------------------------------------
+# To add a photo:
+#   1. Put the picture in assets/img/lab-life/ (JPG, at most about 1600 pixels
+#      on the long side; remove the location data first, or ask Claude to do it).
+#   2. Copy one block below (from "- file:" to "caption:") and change the values.
+#
+#   file      file name of the picture in assets/img/lab-life/
+#   thumb     optional smaller copy (about 800 pixels) used in the grid
+#   alt       one sentence describing the picture, for people who cannot see it
+#   caption   short text shown under the picture
+#   featured  optional: true shows the picture at double size
+#   focus     optional: which part stays visible when the grid crops the
+#             picture, as "horizontal vertical" (default "50% 50%")
+#
+# Photos appear in the order written here.
+# =============================================================================
+
+title: "Beyond the research"
+intro: "Group dinners, conference trips, teaching laboratories and the occasional baseball game."
+
+photos:
+  - file: "lab-gathering.jpg"
+    thumb: "lab-gathering-800.jpg"
+    alt: "Members of the group standing together indoors and smiling at the camera."
+    caption: "Lab gathering"
+    featured: true
+    focus: "50% 40%"
+
+  - file: "soil-lab-class.jpg"
+    thumb: "soil-lab-class-800.jpg"
+    alt: "Students gathered around direct shear test equipment in a teaching laboratory."
+    caption: "Hands-on session in the soil mechanics laboratory"
+    focus: "50% 35%"
+
+  - file: "geowall-build.jpg"
+    thumb: "geowall-build-800.jpg"
+    alt: "A student team sitting around a wooden test box marked NTU that holds their model retaining wall."
+    caption: "Building a model retaining wall for the GeoWall competition"
+
+  - file: "geowall-awards.jpg"
+    thumb: "geowall-awards-800.jpg"
+    alt: "Students holding certificates in a classroom, in front of a blackboard listing the competing teams."
+    caption: "GeoWall competition: the teams and their certificates"
+
+  - file: "iccer-2025-surabaya.jpg"
+    thumb: "iccer-2025-surabaya-800.jpg"
+    alt: "Yu-Wei Hwang and a student holding a certificate in front of the conference banner."
+    caption: "ICCER 2025, Surabaya, Indonesia"
+    focus: "50% 62%"
+
+  - file: "baseball-outing.jpg"
+    thumb: "baseball-outing-800.jpg"
+    alt: "The group in the stands of a baseball stadium, taking a selfie."
+    caption: "Group outing to a baseball game"
+    featured: true
+
+  - file: "japan-trip.jpg"
+    thumb: "japan-trip-800.jpg"
+    alt: "Yu-Wei Hwang and five students standing outside a building, giving a thumbs up."
+    caption: "With students in Japan"
+
+  - file: "japan-dinner.jpg"
+    thumb: "japan-dinner-800.jpg"
+    alt: "The group around a long restaurant table, taking a selfie."
+    caption: "Dinner together in Japan"
+
+  - file: "chicago-lakefront.jpg"
+    thumb: "chicago-lakefront-800.jpg"
+    alt: "Yu-Wei Hwang and three students on a city beach, with high-rise buildings behind them."
+    caption: "On the lakefront in Chicago"
+
+  - file: "group-dinner.jpg"
+    thumb: "group-dinner-800.jpg"
+    alt: "The group around a restaurant table, giving a thumbs up."
+    caption: "Group dinner"

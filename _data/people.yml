@@ -1,0 +1,106 @@
+# =============================================================================
+# LAB MEMBERS
+# -----------------------------------------------------------------------------
+# To add a member: copy one block (the lines from "- name:" down to the next
+# "- name:") and change the values.
+#
+#   name     name as it should appear on the site
+#   role     short line under the name, for example "Ph.D. student"
+#   photo    file name of a square photo in assets/img/people/
+#            (leave it out and the site shows the initials instead)
+#   since    optional, year of joining
+#
+# When someone graduates, move the block from "phd" or "ms" to "alumni"
+# and add "degree" and "year".
+# =============================================================================
+
+intro: "The Geohazard and GeoAI Research Lab is part of the Geotechnical Engineering Division of the Department of Civil Engineering at National Taiwan University. Students in the group work on experiments, numerical modeling and machine learning, often on the same problem."
+
+phd:
+  - name: "Cheng-Hsu Yang"
+    role: "Ph.D. student"
+    photo: "cheng-hsu-yang.jpg"
+  - name: "Lee-Yi Wang"
+    role: "Ph.D. student"
+    photo: "lee-yi-wang.jpg"
+  - name: "Joseph Chou"
+    role: "Ph.D. student"
+    photo: "joseph-chou.jpg"
+  - name: "Ying Cheng"
+    role: "Ph.D. student"
+
+ms:
+  - name: "Chuan-Ning Wu"
+    role: "M.S. student"
+    photo: "chuan-ning-wu.jpg"
+  - name: "Hsin-Hui Huang"
+    role: "M.S. student"
+    photo: "hsin-hui-huang.jpg"
+  - name: "Yun-Chen Liang"
+    role: "M.S. student"
+    photo: "yun-chen-liang.jpg"
+  - name: "Chi-Chang Chen"
+    role: "M.S. student"
+  - name: "Wei-Chung Chao"
+    role: "M.S. student"
+  - name: "Chien-Hsiang Hsu"
+    role: "M.S. student"
+  - name: "Chih-Ting Chen"
+    role: "M.S. student"
+  - name: "Feng-Yu Wu"
+    role: "M.S. student"
+
+alumni:
+  - name: "Chen-Wei Sung"
+    degree: "M.S."
+    year: 2026
+    note: "NTU"
+    photo: "chen-wei-sung.jpg"
+  - name: "Chia-Chi Chang"
+    degree: "M.S."
+    year: 2026
+    note: "NTU"
+    photo: "chia-chi-chang.jpg"
+  - name: "Ching-Ying Yu"
+    degree: "M.S."
+    year: 2025
+    note: "NTU, co‑advised"
+  - name: "Chih-Ying Wang"
+    degree: "M.S."
+    year: 2025
+    note: "NTU, co‑advised"
+  - name: "Yu-Chen Fang"
+    degree: "M.S."
+    year: 2025
+    note: "NYCU"
+  - name: "Yu-Ching Tseng"
+    degree: "M.S."
+    year: 2025
+    note: "NYCU"
+  - name: "Shu-Chi Yang"
+    degree: "M.S."
+    year: 2024
+    note: "NYCU"
+
+# "Join the group" panel (home page and Lab Members page)
+join:
+  headline: "Bring the problem you want to solve. We will find the method together."
+  text: "Earthquakes, landslides, underground caverns, offshore foundations, low-carbon materials, even the surface of the Moon: they all come down to one question, how the ground will respond. Prospective M.S. and Ph.D. students who are curious about that question are welcome to get in touch."
+  how: "To ask about joining, send an email with your CV, your transcripts and a few lines about the problem you would like to work on. Admission to the graduate program is handled by the Department of Civil Engineering at National Taiwan University."
+  principles:
+    - title: "One clear topic"
+      text: "Each student works on a defined part of a research project, with its own milestones. The topic is settled early."
+    - title: "Negative results count"
+      text: "Hypotheses that do not work out are recorded honestly and written into the limitations of the thesis."
+    - title: "Experiments and computation together"
+      text: "People who run tests analyze their own data, and people who write code spend time in the laboratory."
+
+# "After graduation" list on the Lab Members page
+careers_intro: "The training combines laboratory work, numerical modeling and data analysis, which opens several paths after graduation."
+careers:
+  - title: "Engineering practice"
+    text: "Geotechnical and structural consulting, underground and tunnel design, offshore wind development and foundation design, ground improvement and low-carbon materials."
+  - title: "Research institutes and doctoral study"
+    text: "Ph.D. programs in Taiwan and abroad, and research organizations such as the National Center for Research on Earthquake Engineering."
+  - title: "Computation and data"
+    text: "Scientific computing, simulation software development and physics-based machine learning, with hands-on experience of GPU computing and deep learning."

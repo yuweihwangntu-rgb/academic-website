@@ -1,0 +1,19 @@
+{%- comment -%}
+  One lab member card. Usage: {% include member.html m=m %}
+  Shows the photo from assets/img/people/ when "photo" is set, otherwise the initials.
+{%- endcomment -%}
+{%- assign m = include.m -%}
+<li class="member">
+  <div class="member-photo">
+    {%- if m.photo %}
+    <img src="assets/img/people/{{ m.photo }}" width="480" height="480" alt="{{ m.name }}" loading="lazy">
+    {%- else %}
+    {%- assign parts = m.name | split: ' ' %}
+    <span class="member-initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+    {%- endif %}
+  </div>
+  <div class="member-text">
+    <span class="member-name">{{ m.name }}</span>
+    <span class="member-role">{{ m.role }}{% if m.since %} · since {{ m.since }}{% endif %}</span>
+  </div>
+</li>

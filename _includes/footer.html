@@ -1,0 +1,47 @@
+{%- assign base = include.base -%}
+{%- assign p = site.data.profile -%}
+<footer class="site-footer">
+  {% include strata.html %}
+  <div class="footer-body">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="{{ base }}assets/img/lab-logo-192.png" width="72" height="72" alt="{{ site.tagline }} logo" loading="lazy">
+        <div>
+          <p class="footer-lab">{{ site.tagline }}</p>
+          <p>{{ p.department }}<br>{{ p.university }}</p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Contact</h2>
+        <address>
+          {%- for line in p.address %}{{ line }}<br>{% endfor -%}
+          <a href="mailto:{{ p.email }}">{{ p.email }}</a>
+        </address>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Site</h2>
+        <ul class="footer-links">
+          {%- for item in site.data.navigation %}
+          <li><a href="{{ base }}{% if item.id == 'home' %}{{ site.home_href | default: './' }}{% else %}{{ item.url }}{% endif %}">{{ item.label | default: item.title }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Elsewhere</h2>
+        <ul class="footer-links">
+          {%- for l in p.links %}{% if l.url and l.url != '' %}
+          <li><a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a></li>
+          {%- endif %}{% endfor %}
+          <li><a href="https://www.ce.ntu.edu.tw/" rel="noopener">NTU Civil Engineering</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-meta">
+      <p>© {{ site.time | date: '%Y' }} {{ p.name }}. Last updated {{ site.time | date: '%B %Y' }}.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </div>
+</footer>

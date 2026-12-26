@@ -1,0 +1,520 @@
+# =============================================================================
+# PUBLICATIONS
+# -----------------------------------------------------------------------------
+# To add a paper: copy one block (from "- key:" to "short:"), paste it at the
+# top of the "journal:" or "conference:" list, and change the values.
+# The page sorts papers by year automatically.
+#
+#   key            unique id, lower case, no spaces (used for links to the paper)
+#   year           year printed in the citation
+#   authors        list in the published order; write yourself as "Hwang, Y.-W."
+#                  so that the site can show your name in bold
+#   title          sentence case; HTML such as <sub>L</sub> is allowed
+#   venue          journal or conference name
+#   volume, issue, pages   optional (use the article number as "pages")
+#   location       optional, conference city
+#   doi            DOI only, without https://doi.org/
+#   corresponding  true = shows * after your name (journal articles)
+#   lead           true = you are first or corresponding author
+#   selected       true = also shown on the home page
+#   award, note    optional short labels shown under the paper
+#   short          short label used on the Research page, e.g. "Hwang & Yang (2026), SDEE"
+# =============================================================================
+
+journal:
+  - key: hwang-etal-2027-sdee
+    year: 2027
+    authors: ["Hwang, Y.-W.", "Wang, J.-S.", "Yang, C.-H.", "Liang, J.", "Ko, K.-W."]
+    title: "A probabilistic energy-based framework for performance-based liquefaction hazard assessment: From triggering to consequence"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "212"
+    pages: "110717"
+    doi: "10.1016/j.soildyn.2026.110717"
+    corresponding: true
+    lead: true
+    selected: true
+    note: "Accepted September 2026; assigned to the 2027 volume"
+    short: "Hwang et al. (2027), SDEE"
+
+  - key: wang-etal-2026-sdee
+    year: 2026
+    authors: ["Wang, L.-Y.", "Chen, K.-Y.", "Hwang, Y.-W.", "Hung, W.-Y."]
+    title: "A centrifuge study of seismic interactions among three structures on liquefiable ground"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "211"
+    pages: "110599"
+    doi: "10.1016/j.soildyn.2026.110599"
+    corresponding: true
+    lead: true
+    selected: true
+    short: "Wang et al. (2026), SDEE"
+
+  - key: yang-etal-2026-bee
+    year: 2026
+    authors: ["Yang, C.-H.", "Zhang, W.", "Hwang, Y.-W."]
+    title: "Influence of bidirectional shaking on excess pore water pressure generation for liquefaction triggering evaluation"
+    venue: "Bulletin of Earthquake Engineering"
+    volume: "24"
+    pages: "8107–8133"
+    doi: "10.1007/s10518-026-02550-5"
+    corresponding: true
+    lead: true
+    short: "Yang et al. (2026), BEE"
+
+  - key: hwang-yang-2026-sdee
+    year: 2026
+    authors: ["Hwang, Y.-W.", "Yang, C.-H."]
+    title: "Insights into seismic interactions of three aligned structures on layered liquefiable ground"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "202"
+    pages: "110041"
+    doi: "10.1016/j.soildyn.2025.110041"
+    corresponding: true
+    lead: true
+    selected: true
+    note: "Subject of the 2026 ISSMGE Bright Spark Lecture"
+    short: "Hwang & Yang (2026), SDEE"
+
+  - key: hwang-etal-2026-bege
+    year: 2026
+    authors: ["Hwang, Y.-W.", "Wang, J.-S.", "Tsai, C.-C."]
+    title: "A simplified predictive model of liquefaction-induced building settlements from finite-element analysis and case history observations"
+    venue: "Bulletin of Engineering Geology and the Environment"
+    volume: "85"
+    issue: "2"
+    pages: "121"
+    doi: "10.1007/s10064-026-04785-7"
+    corresponding: true
+    lead: true
+    short: "Hwang et al. (2026), BEGE"
+
+  - key: hwang-etal-2026-nathaz
+    year: 2026
+    authors: ["Hwang, Y.-W.", "Chou, J.", "Yang, C.-H.", "Zhang, W.", "Wang, J.-S.", "Yang, H.-C."]
+    title: "Liq-EBM: data-driven assessment of liquefaction triggering and associated ground damage"
+    venue: "Natural Hazards"
+    volume: "122"
+    issue: "8"
+    pages: "344"
+    doi: "10.1007/s11069-026-08100-1"
+    lead: true
+    selected: true
+    short: "Hwang et al. (2026), Nat. Hazards"
+
+  - key: hwang-etal-2026-oe
+    year: 2026
+    authors: ["Hwang, Y.-W.", "Fang, Y.-C.", "Wang, L.-Y."]
+    title: "Seismic performance of offshore wind turbine with tripod bucket foundations on layered liquefiable soils considering pulse-like ground motion and wind load"
+    venue: "Ocean Engineering"
+    volume: "343"
+    pages: "123292"
+    doi: "10.1016/j.oceaneng.2025.123292"
+    corresponding: true
+    lead: true
+    selected: true
+    short: "Hwang et al. (2026), Ocean Eng."
+
+  - key: song-etal-2026-eesd
+    year: 2026
+    authors: ["Song, S.", "Ge, L.", "Wang, L.-Y.", "Hwang, Y.-W."]
+    title: "Experimental evaluation of simplified models for seismic soil–pile–structure interaction: Limitations of rigid-base and equivalent SDOF approaches"
+    venue: "Earthquake Engineering & Structural Dynamics"
+    volume: "55"
+    issue: "6"
+    pages: "1377–1392"
+    doi: "10.1002/eqe.70145"
+    corresponding: true
+    lead: true
+    short: "Song et al. (2026), EESD"
+
+  - key: hwang-dashti-2025-ag
+    year: 2025
+    authors: ["Hwang, Y.-W.", "Dashti, S."]
+    title: "Liquefaction mitigation for building clusters with drainage and densification"
+    venue: "Acta Geotechnica"
+    volume: "20"
+    issue: "11"
+    pages: "5823–5843"
+    doi: "10.1007/s11440-025-02701-z"
+    corresponding: true
+    lead: true
+    short: "Hwang & Dashti (2025), Acta Geotech."
+
+  - key: hwang-wang-2025-sdee
+    year: 2025
+    authors: ["Hwang, Y.-W.", "Wang, J.-S."]
+    title: "Cyclic shear stress reduction ratio evaluation for liquefiable ground treated by in-ground structural walls"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "195"
+    pages: "109414"
+    doi: "10.1016/j.soildyn.2025.109414"
+    corresponding: true
+    lead: true
+    short: "Hwang & Wang (2025), SDEE"
+
+  - key: hwang-etal-2025-jgge
+    year: 2025
+    authors: ["Hwang, Y.-W.", "Dashti, S.", "Bessette, C."]
+    title: "Mitigation of liquefaction damage to shallow-founded structures with in-ground structural walls"
+    venue: "Journal of Geotechnical and Geoenvironmental Engineering"
+    volume: "151"
+    issue: "2"
+    pages: "04024158"
+    doi: "10.1061/JGGEFK.GTENG-12498"
+    corresponding: true
+    lead: true
+    selected: true
+    short: "Hwang et al. (2025), JGGE"
+
+  - key: bessette-etal-2025-jgge
+    year: 2025
+    authors: ["Bessette, C.", "Dashti, S.", "Liel, A. B.", "Hwang, Y.-W."]
+    title: "Machine learning–based settlement models for shallow-founded structures on interbedded liquefiable sites considering dense granular columns"
+    venue: "Journal of Geotechnical and Geoenvironmental Engineering"
+    volume: "151"
+    issue: "11"
+    pages: "04025143"
+    doi: "10.1061/JGGEFK.GTENG-13775"
+    short: "Bessette et al. (2025), JGGE"
+
+  - key: yang-etal-2025-sdee
+    year: 2025
+    authors: ["Yang, H.-C.", "Huang, C.-J.", "Ko, Y.-Y.", "Chen, K.-Y.", "Tsai, C.-C.", "Lin, C.-H.", "Hwang, Y.-W.", "Chu, M.-C.", "Jhuo, Y.-S.", "Hsueh, Y.-T.", "Okano, S.", "Wang, L.-Y.", "Ge, L."]
+    title: "Geotechnical reconnaissance of Hualien Port after the 2024 M<sub>L</sub> 7.2 Hualien earthquake"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "198"
+    pages: "109613"
+    doi: "10.1016/j.soildyn.2025.109613"
+    short: "Yang et al. (2025), SDEE"
+
+  - key: hwang-tiznado-2024-oe
+    year: 2024
+    authors: ["Hwang, Y.-W.", "Tiznado, J. C."]
+    title: "Influence of pulse-like motions and extreme environmental loads on the seismic foundation response of offshore wind turbines on layered liquefiable soils"
+    venue: "Ocean Engineering"
+    volume: "302"
+    pages: "117662"
+    doi: "10.1016/j.oceaneng.2024.117662"
+    corresponding: true
+    lead: true
+    short: "Hwang & Tiznado (2024), Ocean Eng."
+
+  - key: tsai-kan-hwang-2024-bee
+    year: 2024
+    authors: ["Tsai, C.-C.", "Kan, C.-Y.", "Hwang, Y.-W."]
+    title: "LPI-based correction factor for response spectrum at liquefied sites"
+    venue: "Bulletin of Earthquake Engineering"
+    volume: "22"
+    issue: "13"
+    pages: "6281–6303"
+    doi: "10.1007/s10518-024-02005-9"
+    short: "Tsai et al. (2024), BEE"
+
+  - key: hwang-dashti-2023-jgge
+    year: 2023
+    authors: ["Hwang, Y.-W.", "Dashti, S."]
+    title: "Seismic interactions among multiple structures founded on liquefiable soils in a city block"
+    venue: "Journal of Geotechnical and Geoenvironmental Engineering"
+    volume: "149"
+    issue: "9"
+    pages: "04023077"
+    doi: "10.1061/JGGEFK.GTENG-10262"
+    lead: true
+    selected: true
+    award: "Best Paper Award, EOS OpenSees Awards 2025"
+    short: "Hwang & Dashti (2023), JGGE"
+
+  - key: hwang-etal-2023-sdee
+    year: 2023
+    authors: ["Hwang, Y.-W.", "Dashti, S.", "Tiznado, J. C."]
+    title: "Seismic performance of mat-founded building clusters on liquefiable soils treated with ground densification"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "169"
+    pages: "107861"
+    doi: "10.1016/j.soildyn.2023.107861"
+    corresponding: true
+    lead: true
+    short: "Hwang et al. (2023), SDEE"
+
+  - key: hwang-rathje-2023-sdee
+    year: 2023
+    authors: ["Hwang, Y.-W.", "Rathje, E. M."]
+    title: "Insights into seismic slope deformation patterns using finite element analysis"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "164"
+    pages: "107660"
+    doi: "10.1016/j.soildyn.2022.107660"
+    corresponding: true
+    lead: true
+    short: "Hwang & Rathje (2023), SDEE"
+
+  - key: cabas-etal-2023-bssa
+    year: 2023
+    authors: ["Cabas, A.", "Lorenzo-Velazquez, C.", "Ingabire Abayo, N.", "Ji, C.", "Ramirez, J.", "Garcia, F. E.", "Pérodin, J.", "Hwang, Y.-W.", "Dashti, S.", "Ganapati, N. E.", "Nicolas, S.", "Whitworth, M. R. Z.", "Guerrier, K.", "Saint Fleur, N.", "Contreras, S.", "Lagesse, R.", "Marcelin, L. H.", "Remington, C. L."]
+    title: "Intersectional impacts of the 2021 M<sub>w</sub> 7.2 Nippes, Haiti, earthquake from geotechnical and social perspectives"
+    venue: "Bulletin of the Seismological Society of America"
+    volume: "113"
+    issue: "1"
+    pages: "73–98"
+    doi: "10.1785/0120220118"
+    short: "Cabas et al. (2023), BSSA"
+
+  - key: ko-etal-2023-nathaz
+    year: 2023
+    authors: ["Ko, Y.-Y.", "Tsai, C.-C.", "Hwang, J.-H.", "Hwang, Y.-W.", "Ge, L.", "Chu, M.-C."]
+    title: "Failure of engineering structures and associated geotechnical problems during the 2022 M<sub>L</sub> 6.8 Chihshang earthquake, Taiwan"
+    venue: "Natural Hazards"
+    volume: "118"
+    issue: "1"
+    pages: "55–94"
+    doi: "10.1007/s11069-023-05993-0"
+    short: "Ko et al. (2023), Nat. Hazards"
+
+  - key: hwang-etal-2022-jgge-settlement-model
+    year: 2022
+    authors: ["Hwang, Y.-W.", "Bullock, Z.", "Dashti, S.", "Liel, A."]
+    title: "A probabilistic predictive model for foundation settlement on liquefiable soils improved with ground densification"
+    venue: "Journal of Geotechnical and Geoenvironmental Engineering"
+    volume: "148"
+    issue: "5"
+    pages: "04022017"
+    doi: "10.1061/(ASCE)GT.1943-5606.0002768"
+    lead: true
+    short: "Hwang et al. (2022b), JGGE"
+
+  - key: hwang-dashti-kirkwood-2022-jgge
+    year: 2022
+    authors: ["Hwang, Y.-W.", "Dashti, S.", "Kirkwood, P."]
+    title: "Impact of ground densification on the response of urban liquefiable sites and structures"
+    venue: "Journal of Geotechnical and Geoenvironmental Engineering"
+    volume: "148"
+    issue: "1"
+    pages: "04021175"
+    doi: "10.1061/(ASCE)GT.1943-5606.0002710"
+    lead: true
+    short: "Hwang et al. (2022a), JGGE"
+
+  - key: hwang-etal-2021-jgge
+    year: 2021
+    authors: ["Hwang, Y.-W.", "Ramirez, J.", "Dashti, S.", "Kirkwood, P.", "Liel, A. B.", "Camata, G.", "Petracca, M."]
+    title: "Seismic interaction of adjacent structures on liquefiable soils: Insight from centrifuge and numerical modeling"
+    venue: "Journal of Geotechnical and Geoenvironmental Engineering"
+    volume: "147"
+    issue: "8"
+    pages: "04021063"
+    doi: "10.1061/(ASCE)GT.1943-5606.0002546"
+    lead: true
+    short: "Hwang et al. (2021), JGGE"
+
+  - key: nagula-etal-2021-sdee
+    year: 2021
+    authors: ["Nagula, S. S.", "Hwang, Y.-W.", "Dashti, S.", "Grabe, J."]
+    title: "Numerical investigation of liquefaction mitigation potential with vibroflotation"
+    venue: "Soil Dynamics and Earthquake Engineering"
+    volume: "146"
+    pages: "106736"
+    doi: "10.1016/j.soildyn.2021.106736"
+    short: "Nagula et al. (2021a), SDEE"
+
+  - key: nagula-etal-2021-ijge
+    year: 2021
+    authors: ["Nagula, S. S.", "Hwang, Y.-W.", "Dashti, S.", "Grabe, J."]
+    title: "Seismic site response of layered saturated sand: comparison of finite element simulations with centrifuge test results"
+    venue: "International Journal of Geo-Engineering"
+    volume: "12"
+    issue: "1"
+    pages: "Article 26"
+    doi: "10.1186/s40703-021-00155-2"
+    short: "Nagula et al. (2021b), Int. J. Geo-Eng."
+
+  - key: tsai-hwang-lu-2020-acta
+    year: 2020
+    authors: ["Tsai, C.-C.", "Hwang, Y.-W.", "Lu, C.-C."]
+    title: "Liquefaction, building settlement, and residual strength of two residential areas during the 2016 southern Taiwan earthquake"
+    venue: "Acta Geotechnica"
+    volume: "15"
+    issue: "6"
+    pages: "1363–1379"
+    doi: "10.1007/s11440-020-00967-z"
+    short: "Tsai et al. (2020), Acta Geotech."
+
+  - key: hwang-chiou-ge-2019-jog
+    year: 2019
+    authors: ["Hwang, Y.-W.", "Chiou, J.-S.", "Ge, L."]
+    title: "Application of system identification for dynamic characteristics of rocking foundations"
+    venue: "Journal of GeoEngineering"
+    volume: "14"
+    issue: "3"
+    pages: "167–178"
+    doi: "10.6310/jog.201909_14(3).5"
+    lead: true
+    award: "TGS Excellent Paper Award 2020"
+    short: "Hwang et al. (2019), J. GeoEng."
+
+  - key: ko-etal-2019-srl
+    year: 2019
+    authors: ["Ko, Y.-Y.", "Hsu, S.-Y.", "Yang, H.-C.", "Lu, C.-C.", "Hwang, Y.-W.", "Liu, C.-H.", "Hwang, J.-H."]
+    title: "Soil liquefaction and ground settlements in 6 February 2018 Hualien, Taiwan, earthquake"
+    venue: "Seismological Research Letters"
+    volume: "90"
+    issue: "1"
+    pages: "51–59"
+    doi: "10.1785/0220180196"
+    short: "Ko et al. (2019), SRL"
+
+  - key: ge-etal-2019-jmce
+    year: 2019
+    authors: ["Ge, L.", "Hwang, Y.-W.", "Sun, H.", "He, G.-D.", "Chen, R.", "Kang, X."]
+    title: "Effective tensile strength of lightly cemented sand"
+    venue: "Journal of Materials in Civil Engineering"
+    volume: "31"
+    issue: "1"
+    pages: "04018350"
+    doi: "10.1061/(ASCE)MT.1943-5533.0002570"
+    short: "Ge et al. (2019), J. Mater. Civ. Eng."
+
+  - key: tsai-etal-2018-jee
+    year: 2018
+    authors: ["Tsai, C.-C.", "Hsu, S.-Y.", "Wang, K.-L.", "Yang, H.-C.", "Chang, W.-K.", "Chen, C.-H.", "Hwang, Y.-W."]
+    title: "Geotechnical reconnaissance of the 2016 M<sub>L</sub> 6.6 Meinong earthquake in Taiwan"
+    venue: "Journal of Earthquake Engineering"
+    volume: "22"
+    issue: "9"
+    pages: "1710–1736"
+    doi: "10.1080/13632469.2017.1297271"
+    short: "Tsai et al. (2018), J. Earthq. Eng."
+
+  - key: chiou-chen-hwang-2018-jcie
+    year: 2018
+    authors: ["Chiou, J.-S.", "Chen, C.-H.", "Hwang, Y.-W."]
+    title: "Pushover and shaking table tests on a rocking-governed column-footing model on dry dense sand"
+    venue: "Journal of the Chinese Institute of Engineers"
+    volume: "41"
+    issue: "3"
+    pages: "247–258"
+    doi: "10.1080/02533839.2018.1454858"
+    short: "Chiou et al. (2018), J. Chin. Inst. Eng."
+
+conference:
+  - key: hwang-etal-2024-geocongress-owt
+    year: 2024
+    authors: ["Hwang, Y.-W.", "Tiznado, J. C.", "Ge, L.", "Cheng, S.-H."]
+    title: "Influence of pulse-like motions and combined loadings on the seismic response of offshore wind turbines on layered liquefiable soils"
+    venue: "Geo-Congress 2024: Geotechnics of Natural Hazards, Geotechnical Special Publication 349, ASCE"
+    pages: "11–20"
+    location: "Vancouver, Canada"
+    doi: "10.1061/9780784485316.002"
+    lead: true
+    short: "Hwang et al. (2024a), Geo-Congress 2024"
+
+  - key: hwang-etal-2024-geocongress-bidirectional
+    year: 2024
+    authors: ["Hwang, Y.-W.", "Dashti, S.", "Zhang, W."]
+    title: "Influence of bidirectional horizontal shaking on seismic response of structure on liquefiable soils"
+    venue: "Geo-Congress 2024: Geotechnics of Natural Hazards, Geotechnical Special Publication 349, ASCE"
+    pages: "373–382"
+    location: "Vancouver, Canada"
+    doi: "10.1061/9780784485316.039"
+    lead: true
+    short: "Hwang et al. (2024b), Geo-Congress 2024"
+
+  - key: dashti-etal-2024-8icege-keynote
+    year: 2024
+    authors: ["Dashti, S.", "Hwang, Y.-W.", "Bessette, C."]
+    title: "Complications in addressing liquefaction vulnerability in stratified soils from building to cluster to community"
+    venue: "8th International Conference on Earthquake Geotechnical Engineering (8ICEGE), Japanese Geotechnical Society Special Publication"
+    volume: "10"
+    issue: "5"
+    pages: "108–121"
+    location: "Osaka, Japan"
+    doi: "10.3208/jgssp.v10.KL-2-03"
+    note: "Keynote lecture paper"
+    short: "Dashti et al. (2024), 8ICEGE"
+
+  - key: hwang-dashti-2024-8icege
+    year: 2024
+    authors: ["Hwang, Y.-W.", "Dashti, S."]
+    title: "Seismic coupling of structures on liquefiable and mitigated sites with drainage and ground densification methods"
+    venue: "8th International Conference on Earthquake Geotechnical Engineering (8ICEGE), Japanese Geotechnical Society Special Publication"
+    volume: "10"
+    issue: "45"
+    pages: "1671–1676"
+    location: "Osaka, Japan"
+    doi: "10.3208/jgssp.v10.OS-34-01"
+    lead: true
+    short: "Hwang & Dashti (2024), 8ICEGE"
+
+  - key: yang-etal-2024-8icege
+    year: 2024
+    authors: ["Yang, C.-H.", "Hwang, Y.-W.", "Zhang, W.", "Chang, D.-W.", "Yang, K.-H."]
+    title: "Influence of bidirectional shaking on pore water pressure generation for liquefaction triggering evaluation"
+    venue: "8th International Conference on Earthquake Geotechnical Engineering (8ICEGE), Japanese Geotechnical Society Special Publication"
+    volume: "10"
+    issue: "32"
+    pages: "1218–1223"
+    location: "Osaka, Japan"
+    doi: "10.3208/jgssp.v10.OS-21-04"
+    lead: true
+    short: "Yang et al. (2024), 8ICEGE"
+
+  - key: hwang-dashti-2023-geocongress-ml
+    year: 2023
+    authors: ["Hwang, Y.-W.", "Dashti, S."]
+    title: "A machine learning-based approach for predicting structural settlement on layered liquefiable soils improved with densification"
+    venue: "Geo-Congress 2023: Geotechnics of Natural Hazards, Geotechnical Special Publication 338, ASCE"
+    pages: "297–307"
+    location: "Los Angeles, USA"
+    doi: "10.1061/9780784484654.031"
+    lead: true
+    short: "Hwang & Dashti (2023), Geo-Congress 2023"
+
+  - key: hwang-rathje-2023-geocongress
+    year: 2023
+    authors: ["Hwang, Y.-W.", "Rathje, E. M."]
+    title: "Insights into seismic deformation patterns for shallow and deep sliding masses using finite element analysis"
+    venue: "Geo-Congress 2023: Geotechnics of Natural Hazards, Geotechnical Special Publication 338, ASCE"
+    pages: "324–333"
+    location: "Los Angeles, USA"
+    doi: "10.1061/9780784484654.033"
+    lead: true
+    short: "Hwang & Rathje (2023), Geo-Congress 2023"
+
+  - key: hwang-wang-2023-eage
+    year: 2023
+    authors: ["Hwang, Y.-W.", "Wang, J."]
+    title: "How the shear wave velocity uncertainty affects soil-structure interaction on liquefiable soils?"
+    venue: "5th Asia Pacific Meeting on Near Surface Geoscience and Engineering, EAGE"
+    pages: "1–5"
+    location: "Taipei, Taiwan"
+    doi: "10.3997/2214-4609.202378075"
+    lead: true
+    short: "Hwang & Wang (2023), EAGE NSGE 2023"
+
+  - key: hwang-etal-2022-pbd4
+    year: 2022
+    authors: ["Hwang, Y.-W.", "Dashti, S.", "Tiznado, J. C."]
+    title: "Seismic interactions among multiple structures on liquefiable soils improved with ground densification"
+    venue: "4th International Conference on Performance Based Design in Earthquake Geotechnical Engineering (PBD-IV), Geotechnical, Geological and Earthquake Engineering 52, Springer"
+    location: "Beijing, China"
+    doi: "10.1007/978-3-031-11898-2_89"
+    lead: true
+    short: "Hwang et al. (2022), PBD-IV"
+
+  - key: dashti-etal-2022-pbd4
+    year: 2022
+    authors: ["Dashti, S.", "Bullock, Z.", "Hwang, Y.-W."]
+    title: "Performance-based assessment and design of structures on liquefiable soils: From triggering to consequence and mitigation"
+    venue: "4th International Conference on Performance Based Design in Earthquake Geotechnical Engineering (PBD-IV), Geotechnical, Geological and Earthquake Engineering 52, Springer"
+    pages: "376–396"
+    location: "Beijing, China"
+    doi: "10.1007/978-3-031-11898-2_21"
+    short: "Dashti et al. (2022), PBD-IV"
+
+  - key: hwang-etal-2022-12ncee
+    year: 2022
+    authors: ["Hwang, Y.-W.", "Bullock, Z.", "Tsai, C.-C.", "Dashti, S."]
+    title: "LPI-based probabilistic predictive model for foundation settlement on liquefiable sites"
+    venue: "12th U.S. National Conference on Earthquake Engineering (12NCEE), Earthquake Engineering Research Institute"
+    location: "Salt Lake City, USA"
+    lead: true
+    short: "Hwang et al. (2022), 12NCEE"

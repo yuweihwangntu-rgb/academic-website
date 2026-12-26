@@ -1,0 +1,24 @@
+<svg class="illus" viewBox="0 0 320 200" role="img" aria-label="An offshore wind turbine on a monopile driven into a layered seabed, loaded by wind and waves.">
+  <defs>
+    <pattern id="il-dots-off" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.1"/><circle cx="10" cy="9" r="0.9"/></pattern>
+    <marker id="il-ar-off" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="il-accent-stroke"/></marker>
+  </defs>
+  <path class="il-water" d="M0 112q10-7 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0V150H0Z"/>
+  <path class="il-soil-a" d="M0 150H320V174C260 168 200 180 150 174S50 168 0 172Z"/>
+  <path class="il-dots" fill="url(#il-dots-off)" d="M0 150H320V174C260 168 200 180 150 174S50 168 0 172Z"/>
+  <path class="il-soil-b" d="M0 172C50 168 100 168 150 174S260 168 320 174V200H0Z"/>
+  <path class="il-blue-stroke" fill="none" stroke-width="2" stroke-linecap="round" d="M0 112q10-7 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0"/>
+  <g class="il-line">
+    <path class="il-face" d="M166 56 170 104H182L186 56Z"/>
+    <rect class="il-solid" x="168" y="104" width="16" height="88" rx="1.500"/>
+    <path d="M0 150H168M184 150H320"/>
+    <circle class="il-face" cx="176" cy="52" r="5.500"/>
+    <path d="M176 46 172 8M180.500 55.500 213 73M171 55.500 139 73"/>
+  </g>
+  <g class="il-accent-stroke" fill="none" stroke-width="2.200" stroke-linecap="round">
+    <path d="M40 36H84" marker-end="url(#il-ar-off)"/>
+    <path d="M30 56H88" marker-end="url(#il-ar-off)"/>
+    <path d="M40 76H84" marker-end="url(#il-ar-off)"/>
+    <path d="M214 186q7-8 14 0t14 0 14 0 14 0 14 0 14 0"/>
+  </g>
+</svg>

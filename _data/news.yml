@@ -1,0 +1,31 @@
+# =============================================================================
+# NEWS (home page). Newest first; the home page shows the first 8 items.
+# -----------------------------------------------------------------------------
+# To add an item, copy two lines and put them at the top:
+#   - date: "2027-03"      year and month in quotes ("2027" alone also works)
+#     text: "What happened. *Italics* and [links](https://example.org) are allowed."
+# =============================================================================
+
+- date: "2026-09"
+  text: "New paper accepted in *Soil Dynamics and Earthquake Engineering*: [a probabilistic energy-based framework for liquefaction hazard assessment](publications.html#hwang-etal-2027-sdee), from triggering to consequence."
+
+- date: "2026-09"
+  text: "A new graduate course, Experimental and Computational Soil Mechanics, was offered for the first time in Fall 2026."
+
+- date: "2026-08"
+  text: "A three-year project on XXL monopile foundations for offshore wind turbines, funded by the National Science and Technology Council, began."
+
+- date: "2026-07"
+  text: "Centrifuge tests on three adjacent structures on liquefiable ground, led by Ph.D. student Lee-Yi Wang, were [published in *Soil Dynamics and Earthquake Engineering*](publications.html#wang-etal-2026-sdee)."
+
+- date: "2026-06"
+  text: "Yu-Wei delivered the ISSMGE Bright Spark Lecture at the 21st International Conference on Soil Mechanics and Geotechnical Engineering in Vienna: *How Structure–Soil–Structure Interaction Shapes Urban Seismic Resilience on Liquefiable Ground*."
+
+- date: "2025-12"
+  text: "Best Paper Award (Geotechnical Problems) at the first EOS OpenSees Research and Innovation Awards, for [Hwang and Dashti (2023)](publications.html#hwang-dashti-2023-jgge)."
+
+- date: "2025-01"
+  text: "Yu-Wei received the Outstanding Young Geotechnical Engineer Award from the Taiwan Geotechnical Society."
+
+- date: "2024-08"
+  text: "Yu-Wei joined the Department of Civil Engineering at National Taiwan University."

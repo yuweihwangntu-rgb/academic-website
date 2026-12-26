@@ -1,0 +1,58 @@
+# =============================================================================
+# PROFILE: name, position, contact details, short texts about you
+# -----------------------------------------------------------------------------
+# Text between quotes can be edited freely. Keep the two spaces of indentation.
+# =============================================================================
+
+name: "Yu-Wei Hwang"
+name_zh: "黃郁惟"
+title: "Assistant Professor"
+field: "Geotechnical Engineering"
+department: "Department of Civil Engineering"
+university: "National Taiwan University"
+lab: "Geohazard and GeoAI Research Lab"
+
+email: "yuweihwang@ntu.edu.tw"
+address:
+  - "Department of Civil Engineering"
+  - "National Taiwan University"
+  - "No. 1, Sec. 4, Roosevelt Rd., Taipei 10617, Taiwan"
+
+# Links shown on the home page and in the footer.
+# A link with an empty url ("") is hidden, so you can fill it in later.
+# icon can be: id, scholar, github, link
+links:
+  - id: orcid
+    label: "ORCID"
+    url: "https://orcid.org/0000-0002-2319-5336"
+    icon: id
+  - id: scholar
+    label: "Google Scholar"
+    url: ""
+    icon: scholar
+  - id: department
+    label: "NTU faculty page"
+    url: ""
+    icon: link
+
+# Opening text on the home page (one paragraph per line starting with "-")
+intro:
+  - "I study how the ground fails during earthquakes, and what that failure does to buildings and infrastructure. My group combines centrifuge and shaking table tests, three-dimensional numerical modeling and scientific machine learning, and turns the results into methods that engineers can use in performance-based design."
+
+# One-paragraph biography used on the Lab Members page
+bio_short: "Yu-Wei Hwang is an Assistant Professor of Geotechnical Engineering in the Department of Civil Engineering at National Taiwan University, where he leads the Geohazard and GeoAI Research Lab. His research addresses soil liquefaction and its effects on buildings, soil-structure interaction, offshore wind turbine foundations, and machine learning in geotechnical engineering. He received the ISSMGE Bright Spark Lecture Award in 2026."
+
+# Longer biography shown at the bottom of the home page
+bio:
+  - "Dr. Yu-Wei Hwang is an Assistant Professor in the Geotechnical Engineering Division of the Department of Civil Engineering at National Taiwan University (NTU), where he leads the Geohazard and GeoAI Research Lab. He received his B.S. (2014) and M.S. (2016) from NTU and his Ph.D. from the University of Colorado Boulder (2021). Before joining NTU in August 2024, he was a Postdoctoral Research Associate at The University of Texas at Austin and an Assistant Professor at National Yang Ming Chiao Tung University."
+  - "His research addresses the seismic performance of buildings and foundations on liquefiable ground, focusing on conditions that simplified procedures do not cover, such as interaction among neighboring buildings, layered soil profiles, local ground improvement, and pulse-like ground motions. He combines three-dimensional, fully coupled, nonlinear finite element analyses with centrifuge tests, shaking table tests, and case histories, and translates the results into predictive models for performance-based design. His work also covers offshore wind turbine foundations, seismic slope deformation, and explainable machine learning for liquefaction assessment."
+  - "He received the ISSMGE Bright Spark Lecture Award (21st ICSMGE, Vienna, 2026), the Best Paper Award (Geotechnical Problems) of the first EOS OpenSees Research and Innovation Awards (2025), and the Outstanding Young Geotechnical Engineer Award of the Taiwan Geotechnical Society (2025). He is Secretary of ISSMGE TC305 and a member of ISSMGE TC203."
+
+interests:
+  - "Geotechnical earthquake engineering"
+  - "Soil liquefaction and its effects on structures"
+  - "Soil-structure and structure-soil-structure interaction"
+  - "Performance-based design of geosystems"
+  - "Physical model testing and numerical modeling"
+  - "Machine learning in geotechnical engineering"
+  - "Offshore geotechnical engineering"

@@ -1,0 +1,19 @@
+# Main menu. "id" must match the "nav_id" at the top of each page file.
+- id: home
+  label: "Home"
+  url: "index.html"
+- id: research
+  label: "Research"
+  url: "research.html"
+- id: publications
+  label: "Publications"
+  url: "publications.html"
+- id: members
+  label: "Lab Members"
+  url: "members.html"
+- id: teaching
+  label: "Teaching"
+  url: "teaching.html"
+- id: cv
+  label: "CV"
+  url: "cv.html"

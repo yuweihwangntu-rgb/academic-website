@@ -1,0 +1,23 @@
+<svg class="illus" viewBox="0 0 320 200" role="img" aria-label="A recorded ground motion passes through a neural network that is constrained by physics and returns a soil profile.">
+  <g class="il-accent-stroke" fill="none" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 100H26L31 92 36 110 42 70 48 132 54 84 60 112 65 96 70 104H84"/>
+  </g>
+  <g class="il-net-links" fill="none" stroke-width="1.300">
+    <path d="M114 60 160 44M114 60 160 82M114 60 160 120M114 60 160 158M114 100 160 44M114 100 160 82M114 100 160 120M114 100 160 158M114 140 160 44M114 140 160 82M114 140 160 120M114 140 160 158"/>
+    <path d="M160 44 206 70M160 44 206 130M160 82 206 70M160 82 206 130M160 120 206 70M160 120 206 130M160 158 206 70M160 158 206 130"/>
+  </g>
+  <g class="il-line">
+    <circle class="il-face" cx="114" cy="60" r="8"/><circle class="il-face" cx="114" cy="100" r="8"/><circle class="il-face" cx="114" cy="140" r="8"/>
+    <circle class="il-node-b" cx="160" cy="44" r="8"/><circle class="il-node-a" cx="160" cy="82" r="8"/><circle class="il-node-b" cx="160" cy="120" r="8"/><circle class="il-node-a" cx="160" cy="158" r="8"/>
+    <circle class="il-face" cx="206" cy="70" r="8"/><circle class="il-face" cx="206" cy="130" r="8"/>
+  </g>
+  <g>
+    <rect class="il-soil-crust" x="246" y="34" width="56" height="30"/>
+    <rect class="il-soil-a" x="246" y="64" width="56" height="50"/>
+    <rect class="il-soil-b" x="246" y="114" width="56" height="52"/>
+    <rect class="il-line" fill="none" x="246" y="34" width="56" height="132" rx="1.500"/>
+    <path class="il-line" d="M246 64H302M246 114H302"/>
+    <path class="il-ink-stroke" fill="none" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round" d="M262 38V64H272V114H288V162"/>
+  </g>
+  <path class="il-ink-stroke" fill="none" stroke-width="2" stroke-linecap="round" d="M220 100H236M231 95 236 100 231 105"/>
+</svg>

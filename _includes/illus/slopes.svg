@@ -1,0 +1,18 @@
+<svg class="illus" viewBox="0 0 320 200" role="img" aria-label="A slope with a curved sliding surface; material moves downslope and spreads at the toe as a granular flow.">
+  <defs>
+    <pattern id="il-dots-slope" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.1"/><circle cx="10" cy="9" r="0.9"/></pattern>
+    <marker id="il-ar-slope" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="il-accent-stroke"/></marker>
+  </defs>
+  <path class="il-soil-b" d="M0 60H96L214 150H320V200H0Z"/>
+  <path class="il-soil-a" d="M40 60H96L214 150H236C176 152 96 132 40 60Z"/>
+  <path class="il-dots" fill="url(#il-dots-slope)" d="M40 60H96L214 150H236C176 152 96 132 40 60Z"/>
+  <path class="il-line" d="M0 60H96L214 150H320"/>
+  <path class="il-ink-stroke" fill="none" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" d="M40 60C96 132 176 152 236 150"/>
+  <g class="il-particles">
+    <circle cx="222" cy="143" r="4"/><circle cx="233" cy="145" r="3.200"/><circle cx="243" cy="141" r="4.400"/><circle cx="254" cy="145" r="3"/><circle cx="263" cy="143" r="3.600"/><circle cx="273" cy="146" r="2.600"/><circle cx="284" cy="145" r="2.800"/><circle cx="237" cy="136" r="3"/><circle cx="249" cy="134" r="2.600"/><circle cx="228" cy="134" r="2.400"/><circle cx="296" cy="147" r="2"/>
+  </g>
+  <g class="il-accent-stroke" fill="none" stroke-width="2.200" stroke-linecap="round">
+    <path d="M112 54 160 91" marker-end="url(#il-ar-slope)"/>
+    <path d="M20 186q7-8 14 0t14 0 14 0 14 0 14 0 14 0"/>
+  </g>
+</svg>

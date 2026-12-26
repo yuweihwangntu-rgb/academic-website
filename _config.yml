@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# Site settings. Most text on the site lives in the _data/ folder, not here.
+# After editing this file, GitHub rebuilds the site automatically (1-2 minutes).
+# ---------------------------------------------------------------------------
+
+title: "Yu-Wei Hwang"
+tagline: "Geohazard and GeoAI Research Lab"
+description: >-
+  Yu-Wei Hwang is an Assistant Professor of Geotechnical Engineering at National Taiwan University.
+  The Geohazard and GeoAI Research Lab studies soil liquefaction, structure-soil-structure interaction,
+  offshore wind turbine foundations, seismic slope stability, and scientific machine learning for geotechnical engineering.
+lang: en
+
+# Leave "url" and "baseurl" unset: GitHub Pages fills them in automatically,
+# so the site works both at username.github.io and at username.github.io/repository.
+
+# This site has its own design, so GitHub's default theme is switched off.
+theme: null
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+plugins:
+  - jekyll-sitemap
+
+# Files that are part of the repository but not part of the website
+exclude:
+  - README.md
+  - MAINTENANCE.zh-TW.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - docs
+  - vendor
+  - tools
+  - "*.log"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
