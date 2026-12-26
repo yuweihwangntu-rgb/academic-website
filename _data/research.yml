@@ -219,7 +219,7 @@ methods:
     text: "Maximum likelihood calibration against field case histories, Monte Carlo simulation and Bayesian model factors."
   - title: "Machine learning"
     text: "Explainable Boosting Machine in published work; physics-informed neural networks and neural operator surrogates in development."
-  - title: "Field reconnaissance"
+  - title: "Post-earthquake reconnaissance"
     text: "Case histories from the 2016 Meinong, 2018 and 2024 Hualien and 2022 Chihshang earthquakes in Taiwan, and the 2021 Nippes earthquake in Haiti."
 
 funding_text: "The group's research is funded mainly by the National Science and Technology Council (NSTC) of Taiwan. Current projects include a three-year study of XXL monopile foundations for offshore wind turbines, and a collaborative project on liquefaction mechanisms and soil-structure interaction in which Yu-Wei is a co-principal investigator."

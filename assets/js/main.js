@@ -124,7 +124,7 @@
       viewer.className = 'lightbox';
       viewer.setAttribute('aria-label', 'Photo viewer');
       viewer.innerHTML =
-        '<figure><img alt=""><figcaption><span class="lightbox-caption"></span><span class="lightbox-count"></span></figcaption></figure>' +
+        '<figure><img alt=""><figcaption aria-live="polite" aria-atomic="true"><span class="lightbox-caption"></span><span class="lightbox-count"></span></figcaption></figure>' +
         '<button type="button" class="lightbox-prev" aria-label="Previous photo">' + icon('i-arrow') + '</button>' +
         '<button type="button" class="lightbox-next" aria-label="Next photo">' + icon('i-arrow') + '</button>' +
         '<button type="button" class="lightbox-close" aria-label="Close photo viewer">' + icon('i-close') + '</button>';

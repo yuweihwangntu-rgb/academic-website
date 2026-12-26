@@ -67,6 +67,7 @@ description: "Courses taught by Yu-Wei Hwang at National Taiwan University, incl
           <source src="assets/video/{{ v.file }}" type="video/mp4">
           <a href="assets/video/{{ v.file }}">Download this video</a>
         </video>
+        <img class="clip-poster print-only" src="assets/video/{{ v.poster }}" width="{{ v.width }}" height="{{ v.height }}" alt="">
         <figcaption>{{ v.caption }}{% if v.length %} <span class="clip-meta">{{ v.length }} · no sound</span>{% endif %}</figcaption>
       </figure>
       {%- endfor %}

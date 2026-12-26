@@ -62,14 +62,14 @@ project:
       width: 1280
       height: 720
       length: "35 s"
-      alt: "Video: a clear box of saturated sand with a model block shakes on a small shaking table in the laboratory."
+      alt: "Video: a clear box of saturated sand with a model block shakes on a small shaking table in the laboratory; the water surges and the block tilts and settles into the sand."
       caption: "A model block in saturated sand on the shaking table."
     - file: "shaking-table-project-2.mp4"
       poster: "shaking-table-project-2.jpg"
       width: 576
       height: 1024
       length: "24 s"
-      alt: "Video: a three-story model frame standing on saturated sand shakes on the shaking table while smartphones record it."
+      alt: "Video: a three-story model frame standing on saturated sand shakes on the shaking table while smartphones record it; the frame leans and finally falls over."
       caption: "A model building on saturated sand, recorded with smartphones."
 
 tools_intro: "These browser-based applications were written for in-class exercises. They run in a web browser with nothing to install, and they are openly available online."
