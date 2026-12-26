@@ -39,8 +39,9 @@
         </ul>
       </div>
     </div>
+    {% include visitors.html base=base %}
     <div class="container footer-meta">
-      <p>© {{ site.time | date: '%Y' }} {{ p.name }}. Last updated {{ site.time | date: '%B %Y' }}.</p>
+      <p>© {{ site.time | date: '%Y' }} {{ p.name }}</p>
       <p><a href="#top">Back to top</a></p>
     </div>
   </div>

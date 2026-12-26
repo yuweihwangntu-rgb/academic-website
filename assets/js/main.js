@@ -181,4 +181,22 @@
       done('Copy failed');
     }
   });
+
+  /* ----- Visit count for the map in the footer -----
+     count.js (only loaded when "goatcounter" is set in _config.yml) records the page itself.
+     This adds one "visit" event, which GoatCounter counts once per visitor within eight hours. */
+  function countVisit() {
+    window.goatcounter.count({ path: 'visit', title: 'Visit', event: true });
+  }
+  if (window.goatcounter && window.goatcounter.count) {
+    if (document.visibilityState === 'visible') {
+      countVisit();
+    } else {
+      document.addEventListener('visibilitychange', function seen() {
+        if (document.visibilityState !== 'visible') { return; }
+        document.removeEventListener('visibilitychange', seen);
+        countVisit();
+      });
+    }
+  }
 })();

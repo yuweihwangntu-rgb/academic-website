@@ -24,6 +24,7 @@
 | 課程、課程專題影片、教學工具、推廣活動 | `_data/teaching.yml`，影片放在 `assets/video/` |
 | 學歷、經歷、獎項、服務、演講、計畫 | `_data/cv.yml` |
 | 上方選單 | `_data/navigation.yml` |
+| 頁尾的造訪次數與世界地圖 | 自動更新，不用手動改（見「三、常見工作」最後一項） |
 
 ## 三、常見工作
 
@@ -135,6 +136,28 @@ Teaching 頁面的「Soil Dynamics final project」區塊由 `_data/teaching.yml
 ### 修改課程、獎項、演講
 
 `_data/teaching.yml` 和 `_data/cv.yml` 的做法相同：複製一段、貼上、修改。
+
+### 頁尾的造訪次數與世界地圖
+
+數字來自免費的 [GoatCounter](https://www.goatcounter.com/)，每天凌晨自動更新一次，平常不需要做任何事。同一位訪客在 8 小時內不論看幾頁都只算一次，也不使用 cookie。GoatCounter 是用 IP 位址加上瀏覽器來判斷是不是同一位訪客，所以換裝置或換網路會重複計算，多人共用同一個對外 IP 時則可能只算一次，數字請當作概估。
+
+第一次設定：
+
+1. 在 [GoatCounter](https://www.goatcounter.com/signup) 註冊免費帳號，並點驗證信裡的連結。
+2. 登入後點右上角的帳號，選 **API**。Name 隨意填，權限只勾 **Read statistics**，按 **Add new**，再按 **show** 顯示 token 並複製。
+3. 在這個 repository 的 **Settings**，左側選 **Secrets and variables**，再選 **Actions**，按 **New repository secret**。Name 填 `GOATCOUNTER_TOKEN`，Secret 貼上剛才的 token。token 等於密碼，請不要寫進任何檔案。
+4. 在 `_config.yml` 的 `goatcounter:` 填入帳號名稱（網址 `.goatcounter.com` 前面那一段）。
+
+設定完成後，頁尾不會馬上出現數字：要先有人造訪網站，再等到下一次更新（隔天凌晨）才會顯示。想早點確認，可以自己打開網站看一頁，過一分鐘後再依下面的方式手動更新。
+
+其他：
+
+- 不想把自己算進去：用自己的瀏覽器打開網站首頁，在網址最後加上 `#toggle-goatcounter` 後按 Enter，沒有跳出提示就重新整理一次。提示裡寫 **DISABLED** 才表示不再計算；如果寫 **ENABLED**，表示又恢復計算，再重新整理一次即可。完成後把網址最後這一段刪掉。每個瀏覽器各做一次。
+- GoatCounter 網站上的總數會比頁尾大，這是正常的：那裡把每個頁面分開計算，再加上一個名為 `visit` 的事件；頁尾只使用 `visit` 的次數。
+- 想立刻更新：到 **Actions** 分頁，左側選 **Update visitor map**，按 **Run workflow**。
+- 收到 GitHub 寄來 Update visitor map 失敗的通知：點進去看紅色的錯誤訊息，會說明是帳號名稱不對，還是 token 失效。token 失效時，重做上面的第 2 步，再到第 3 步的頁面，點 `GOATCOUNTER_TOKEN` 右側的鉛筆，貼上新的 token。
+- 如果 **Actions** 分頁顯示 Update visitor map 已被停用（repository 超過 60 天沒有更新時，GitHub 會自動停用），按 **Enable workflow**，再按 **Run workflow**。
+- 要關閉：把 `_config.yml` 改回 `goatcounter: ""`，計數和地圖就會一起消失。
 
 ## 四、編輯 YAML 檔的注意事項
 

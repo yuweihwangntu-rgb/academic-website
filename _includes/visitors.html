@@ -1,0 +1,33 @@
+{%- comment -%}
+  Visitor count and world map in the footer.
+  The numbers come from _data/visitors.json, which .github/workflows/visitors.yml rewrites once a day.
+  Nothing is shown until "goatcounter" is set in _config.yml and the first visits have been counted.
+{%- endcomment -%}
+{%- assign v = site.data.visitors -%}
+{%- if site.goatcounter and site.goatcounter != '' and v.visits > 0 -%}
+{%- assign points = site.data.map_points -%}
+{%- assign names = '' | split: '' -%}
+{%- for c in v.places -%}{%- assign pt = points[c.code] -%}{%- if pt -%}{%- assign names = names | push: pt.name -%}{%- endif -%}{%- endfor -%}
+{%- assign thousands = v.visits | divided_by: 1000 -%}
+<div class="container">
+  <section class="visitors" aria-labelledby="visitors-heading">
+    <div class="visitors-text">
+      <h2 class="footer-heading" id="visitors-heading">Visitors</h2>
+      <p class="visitors-count"><strong>{% if thousands > 0 %}{{ thousands }},{{ v.visits | modulo: 1000 | prepend: '000' | slice: -3, 3 }}{% else %}{{ v.visits }}{% endif %}</strong> visit{% if v.visits != 1 %}s{% endif %}{% if names.size > 0 %} from {{ names.size }} {% if names.size == 1 %}country or region{% else %}countries and regions{% endif %}{% endif %}</p>
+      {%- if names.size > 1 %}
+      <p>Most visits: {{ names | slice: 0, 5 | join: ', ' }}</p>
+      {%- endif %}
+      <p class="visitors-note">{% if v.since and v.since != '' %}Since {{ v.since | date: '%B %Y' }}, updated daily.{% else %}Updated daily.{% endif %} Counted without cookies by <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>.</p>
+    </div>
+    <div class="visitors-map">
+      <img src="{{ include.base }}assets/img/world-map.svg" width="672" height="301" alt="" loading="lazy">
+      <svg viewBox="-6 0 672 301" role="img" aria-label="World map of where visitors came from{% if names.size > 0 %}: {{ names | slice: 0, 10 | join: ', ' | escape }}{% if names.size > 10 %} and {{ names.size | minus: 10 }} more{% endif %}{% endif %}">
+        {%- for c in v.places -%}{%- assign pt = points[c.code] -%}{%- if pt -%}
+        {%- if c.visits >= 1000 -%}{%- assign r = 12 -%}{%- elsif c.visits >= 100 -%}{%- assign r = 9.5 -%}{%- elsif c.visits >= 10 -%}{%- assign r = 7.5 -%}{%- else -%}{%- assign r = 5.5 -%}{%- endif %}
+        <circle cx="{{ pt.x }}" cy="{{ pt.y }}" r="{{ r }}"><title>{{ pt.name | escape }}: {{ c.visits }} visit{% if c.visits != 1 %}s{% endif %}</title></circle>
+        {%- endif -%}{%- endfor %}
+      </svg>
+    </div>
+  </section>
+</div>
+{%- endif -%}

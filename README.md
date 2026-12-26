@@ -23,6 +23,7 @@ rebuilds by itself within a few minutes.
 | Education, appointments, awards, service, talks, grants | `_data/cv.yml` |
 | Menu | `_data/navigation.yml` |
 | Site title and description | `_config.yml` |
+| Visitor count and map in the footer | automatic, see below |
 
 The position is also written in `bio` and `bio_short` in `_data/profile.yml`, in `description`
 in `_config.yml` and at the top of `cv.html`, and in the link-preview image
@@ -45,6 +46,15 @@ If the files are not on GitHub yet, create a repository and upload the contents 
 
 All links inside the site are relative, so it works at either address without changes.
 
+## Visitor count and map
+
+`assets/js/count.js` reports page views to [GoatCounter](https://www.goatcounter.com/) (no cookies),
+and `main.js` adds one `visit` event, which is the number shown in the footer.
+Once a day `.github/workflows/visitors.yml` runs `tools/update_visitors.py`, which reads the totals
+per country and saves them in `_data/visitors.json`; `_includes/visitors.html` draws them. It needs
+the GoatCounter account name in `goatcounter` in `_config.yml` and a read-only API token in the
+repository secret `GOATCOUNTER_TOKEN`. While the account name is empty, nothing is counted or shown.
+
 ## Preview on your own computer (optional)
 
 ```
@@ -60,3 +70,4 @@ Text and the lab logo: © Yu-Wei Hwang and the Geohazard and GeoAI Research Lab.
 Photographs of people belong to the people shown or to their photographers. Please do not reuse them.
 Fonts: Inter, Source Serif 4 and IBM Plex Mono, under the SIL Open Font License 1.1
 (see `assets/fonts/LICENSE.txt`). The diagrams on the Research page were drawn for this site.
+World map outline: [Natural Earth](https://www.naturalearthdata.com/), public domain. `count.js`: GoatCounter, ISC License.

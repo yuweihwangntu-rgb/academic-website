@@ -82,6 +82,9 @@
   </main>
 
   {% include footer.html base=base %}
+  {%- if site.goatcounter and site.goatcounter != '' and page.sitemap != false %}
+  <script src="{{ base }}assets/js/count.js" data-goatcounter="https://{{ site.goatcounter | remove: 'https://' | remove: 'http://' | split: '.' | first | strip }}.goatcounter.com/count" defer></script>
+  {%- endif %}
   <script src="{{ base }}assets/js/main.js" defer></script>
 </body>
 </html>
