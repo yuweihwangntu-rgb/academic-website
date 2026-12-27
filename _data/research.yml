@@ -8,6 +8,13 @@
 #   short_title  shorter title for the home page card
 #   one_liner    one sentence for the home page card
 #   summary      paragraphs on the Research page
+#   figures      result figures shown under the drawing (files in
+#                assets/img/research/). "number" is the figure number in the
+#                paper and "pub" the key of the paper in publications.yml.
+#                Add one of these two lines to say where the picture comes from:
+#                  manuscript: 2026   taken unchanged from the accepted manuscript
+#                                     (Elsevier); the year is its copyright year
+#                  redrawn: true      drawn for this site from published values
 #   findings     "text" plus an optional "cite" label and "pub" (the key of a
 #                paper in publications.yml, which makes the label a link)
 #   pubs         keys of related papers in publications.yml
@@ -15,40 +22,57 @@
 
 headline: "How the ground fails, and what that failure means for buildings and infrastructure"
 
-home_blurb: "Six connected themes, from the seismic interaction of neighboring buildings on liquefiable ground to scientific machine learning. Together they combine physical model tests, numerical simulation and data."
+home_blurb: "Six connected themes, from the seismic interaction of neighboring buildings on liquefiable ground to scientific machine learning, combining physical model tests, numerical simulation and data."
 
 overview:
-  - "The Geohazard and GeoAI Research Lab studies how the ground fails during earthquakes and other extreme events, and what that failure means for buildings and infrastructure. The core of the work is the seismic performance of buildings and foundations on liquefiable ground under conditions that simplified procedures do not cover: interaction among neighboring buildings, layered soil profiles, local ground improvement and pulse-like ground motions."
-  - "The long-term aim is a performance-based procedure for liquefaction assessment, from triggering to consequences, that can be applied to urban blocks and offshore wind farms in Taiwan."
+  - "The Geohazard and GeoAI Research Lab studies how the ground fails during earthquakes and other extreme events, and what that failure means for buildings and infrastructure. Its core topic is the seismic performance of buildings and foundations on liquefiable ground under conditions that simplified procedures do not cover: interaction among neighboring buildings, layered soil profiles, local ground improvement and pulse-like ground motions."
+  - "The long-term aim is a performance-based procedure for liquefaction assessment, from triggering to consequences, for urban blocks and offshore wind farms in Taiwan."
 
 approach:
   - title: "Physical model tests"
-    text: "Centrifuge and shaking table tests define how soil, foundations and structures fail, and provide the data against which the numerical models are checked."
+    text: "Centrifuge and shaking table tests show how soil, foundations and structures fail, and provide data for checking the numerical models."
   - title: "Numerical simulation"
     text: "Three-dimensional, fully coupled, nonlinear analyses explain the mechanisms behind the observations and extend them to conditions that cannot be tested."
   - title: "Scientific machine learning"
-    text: "Explainable and physics-based models are intended to carry the results of simulations and field case histories into predictions that are fast enough to enter the design process."
+    text: "Explainable and physics-based models are intended to turn simulations and field case histories into predictions fast enough for design."
 
 themes:
   - id: building-clusters
     illus: clusters
     title: "Seismic interaction of building clusters on liquefiable ground"
     short_title: "Building clusters on liquefiable ground"
-    one_liner: "Buildings in a city block interact through the soil beneath them, so the settlement and tilt of a building depend on its neighbors and on its position in the block."
+    one_liner: "Buildings in a city block interact through the soil beneath them, so a building's settlement and tilt depend on its neighbors and its position in the block."
     summary:
-      - "Most procedures for estimating liquefaction-induced settlement and tilt assume an isolated building, yet buildings in cities stand in rows and blocks. The group studies structure-soil-structure interaction among two, three and more shallow-founded buildings with centrifuge tests and three-dimensional, fully coupled, nonlinear finite element analyses."
-      - "The work separates the roles of building position, spacing, building height and pulse-like ground motion. For the conditions considered in the numerical studies, interaction among three or more buildings reduced average settlement but amplified the permanent tilt of edge and corner buildings, a response that models of one or two buildings did not capture. Centrifuge tests on three aligned buildings confirmed the tilt amplification of edge buildings. This line of work was the subject of the 2026 ISSMGE Bright Spark Lecture."
+      - "Most procedures for estimating liquefaction-induced settlement and tilt assume an isolated building, yet city buildings stand in rows and blocks. The group studies structure-soil-structure interaction among two, three and more shallow-founded buildings with centrifuge tests and three-dimensional, fully coupled, nonlinear finite element analyses."
+      - "The work separates the roles of building position, spacing, building height and pulse-like ground motion. For the conditions considered in the numerical studies, three or more buildings responded in ways not captured by models of one or two, and centrifuge tests on three aligned buildings confirmed the tilt amplification of edge buildings. This work was the subject of the 2026 ISSMGE Bright Spark Lecture."
+    figures:
+      - file: "three-buildings-settlement.jpg"
+        width: 1384
+        height: 508
+        number: "Fig. 7 (upper part)"
+        pub: hwang-yang-2026-sdee
+        manuscript: 2025
+        caption: "Simulated settlement below three buildings. Under strong shaking (H), buildings 1.25&nbsp;m apart share one settlement zone, while buildings 10&nbsp;m apart keep largely separate ones."
+        alt: "Colored cross-sections of ground settlement below three buildings. In strong shaking, one merged zone lies under buildings 1.25 m apart, and three distinct zones lie under buildings 10 m apart."
+      - file: "three-buildings-centrifuge.jpg"
+        width: 1400
+        height: 1203
+        number: "Fig. 10"
+        pub: wang-etal-2026-sdee
+        manuscript: 2026
+        caption: "Centrifuge tests of three adjacent buildings and an isolated one (blue). Settlements were similar, but the side building (yellow) tilted more than the isolated one, and the middle building (orange) ended nearly level."
+        alt: "Two line charts against time for an isolated building and for the middle and one side building of a row of three. The three settlement curves end close together; the tilt curves separate, with the side building tilting most and the middle building near zero."
     findings:
-      - text: "In numerical analyses of a city block, interaction among three or more buildings reduced the average foundation settlement compared with an isolated building or a pair of buildings, but amplified the permanent tilt of side and corner buildings."
+      - text: "In numerical analyses of a city block, interaction among three or more buildings reduced the average foundation settlement relative to one or two buildings, but amplified the permanent tilt of side and corner buildings."
         cite: "Hwang & Dashti, 2023"
         pub: hwang-dashti-2023-jgge
-      - text: "In centrifuge tests under a pulse-like motion, and for the conditions studied, three structures spaced one foundation width apart settled about as much as an isolated structure by the end of shaking, yet the permanent tilt of the side structure was approximately 2.75 times that of the isolated case, while the middle structure developed almost no permanent tilt."
+      - text: "For the conditions studied in centrifuge tests under a pulse-like motion, three structures spaced one foundation width apart settled about as much as an isolated one by the end of shaking, yet the permanent tilt of the side structure was approximately 2.75 times that of the isolated case, while the middle structure developed almost no permanent tilt."
         cite: "Wang et al., 2026"
         pub: wang-etal-2026-sdee
-      - text: "In numerical analyses of three aligned buildings on layered liquefiable ground, interaction was most pronounced for edge buildings at small spacings and became minor once the spacing exceeded two times the foundation width. High-intensity pulse-like motions produced larger settlements and tilts than non-pulse motions."
+      - text: "In numerical analyses of three aligned buildings on layered liquefiable ground, interaction was most pronounced for edge buildings at small spacings and became minor once the spacing exceeded two foundation widths. High-intensity pulse-like motions produced larger settlements and tilts than non-pulse motions."
         cite: "Hwang & Yang, 2026"
         pub: hwang-yang-2026-sdee
-      - text: "In related soil-structure interaction work that does not involve liquefiable ground, 1-g shaking table tests on soil-pile-structure systems in dry sand showed that rigid-base and equivalent single-degree-of-freedom models overestimated structural stiffness and underestimated seismic demands, particularly at higher peak base accelerations."
+      - text: "In related soil-structure interaction work without liquefiable ground, <span class=\"nowrap\">1-g</span> shaking table tests on soil-pile-structure systems in dry sand showed that equivalent single-degree-of-freedom and rigid-base models overestimated structural stiffness and underestimated seismic demands, particularly at higher peak base accelerations."
         cite: "Song et al., 2026"
         pub: song-etal-2026-eesd
     pubs: [hwang-yang-2026-sdee, wang-etal-2026-sdee, song-etal-2026-eesd, hwang-dashti-2023-jgge, hwang-etal-2021-jgge]
@@ -57,21 +81,38 @@ themes:
     illus: mitigation
     title: "Liquefaction mitigation: <span class=\"nowrap\">in-ground</span> structural walls, densification and drainage"
     short_title: "Liquefaction mitigation"
-    one_liner: "Ground improvement designed for free-field conditions can reduce settlement yet increase tilt, and can change the response of an untreated neighboring building."
+    one_liner: "Ground improvement designed for free-field conditions can reduce settlement yet increase tilt and alter the response of an untreated neighbor."
     summary:
-      - "Design methods for common liquefaction countermeasures are typically based on free-field conditions and do not account for interaction with the building, its foundation or its neighbors. The group evaluates in-ground structural walls, ground densification and enhanced drainage together with the layered soil, the mat foundation and the structure, using three-dimensional, fully coupled, nonlinear finite element analyses validated with centrifuge tests."
-      - "For the conditions considered, mitigation that reduced settlement sometimes increased tilt, and treating only one building in a group could increase the tilt of an untreated neighbor. A simplified relationship, with quantified uncertainty, for the reduction of cyclic shear stress within walled ground supports preliminary design."
+      - "Design methods for common liquefaction countermeasures are typically based on free-field conditions and do not account for interaction with the building, its foundation or its neighbors. The group evaluates in-ground structural walls, densification and enhanced drainage together with the layered soil, mat foundation and structure, using three-dimensional, fully coupled, nonlinear finite element analyses validated with centrifuge tests."
+      - "For the conditions considered, mitigation that reduced settlement sometimes increased tilt, and treating only one building in a group could increase the tilt of an untreated neighbor."
+    figures:
+      - file: "densified-ground-tilt.jpg"
+        width: 1400
+        height: 954
+        number: "Fig. 9"
+        pub: hwang-etal-2023-sdee
+        manuscript: 2023
+        caption: "Simulated ground displacement around buildings on densified liquefiable soil, seen from above, for one earthquake motion. Arrows show foundation tilt: inward at 1&nbsp;m spacing, slightly outward and smaller at 9&nbsp;m."
+        alt: "Four plan-view color maps of ground displacement around two and four square buildings, with long arrows pointing inward at 1 m spacing and short arrows pointing outward at 9 m spacing."
+      - file: "in-ground-walls-profiles.jpg"
+        width: 1400
+        height: 1202
+        number: "Fig. 7"
+        pub: hwang-wang-2025-sdee
+        manuscript: 2025
+        caption: "Simulated peak shear stress, pore pressure ratio and shear strain with depth. Ground between walls 6&nbsp;m apart (red) generally had lower stress and strain than untreated ground (blue), and slightly lower pore pressure."
+        alt: "Three depth profiles comparing ground enclosed by in-ground walls (red triangles) with untreated ground (blue circles). The red values are lower over nearly all of the depth, and their shear strain is almost zero."
     findings:
-      - text: "In-ground structural walls reduced the permanent settlement of the foundation in most cases, although not to acceptable levels, and at the expense of larger peak transient and residual tilt."
+      - text: "In-ground structural walls reduced the permanent foundation settlement in most cases, although not to acceptable levels, and at the expense of larger peak transient and residual tilt."
         cite: "Hwang et al., 2025"
         pub: hwang-etal-2025-jgge
-      - text: "For soil enclosed by in-ground structural walls, closer wall spacing and greater wall stiffness enhanced the reduction in cyclic shear stress. A simplified procedure with a probabilistic model factor from Bayesian inference was proposed for design."
+      - text: "For soil enclosed by in-ground structural walls, closer wall spacing and greater wall stiffness enhanced the reduction in cyclic shear stress. A simplified design procedure with a probabilistic model factor from Bayesian inference was proposed."
         cite: "Hwang & Wang, 2025"
         pub: hwang-wang-2025-sdee
       - text: "Among the strategies evaluated, densification combined with enhanced drainage under and around the entire footing was the most effective in reducing the permanent settlement and tilt of the mitigated foundation. For the conditions evaluated, mitigation under one structure notably amplified the permanent tilt of its unmitigated neighbor at shorter spacings, with a minor effect on its settlement."
         cite: "Hwang & Dashti, 2025"
         pub: hwang-dashti-2025-ag
-      - text: "For the conditions evaluated, interaction among adjacent mat-founded buildings on densified ground could reduce the average settlement of the mitigated structures, relative to an isolated building, at spacings greater than 0.5 times the foundation width, but amplified their permanent tilt at smaller spacings."
+      - text: "For the conditions evaluated, interaction among adjacent mat-founded buildings on densified ground could reduce their average settlement, relative to an isolated building, at spacings greater than 0.5 times the foundation width, but amplified their permanent tilt at smaller spacings."
         cite: "Hwang et al., 2023"
         pub: hwang-etal-2023-sdee
     pubs: [hwang-etal-2025-jgge, hwang-wang-2025-sdee, hwang-dashti-2025-ag, hwang-etal-2023-sdee, hwang-etal-2022-jgge-settlement-model, hwang-dashti-kirkwood-2022-jgge, nagula-etal-2021-sdee]
@@ -82,19 +123,36 @@ themes:
     short_title: "From triggering to consequences"
     one_liner: "Probabilistic, energy-based and explainable models that estimate how much the ground and buildings settle, from a single site to a regional map."
     summary:
-      - "Engineering practice can estimate reasonably well whether liquefaction will be triggered in the free field, but performance-based design needs the consequence: how much the ground and a building will settle. The group develops simplified models that link triggering analysis to engineering demand parameters."
-      - "These include probabilistic settlement models for low-rise buildings on shallow foundations, an energy-based framework that gives the full distribution of ground settlement for a given seismic demand, and Liq-EBM, an explainable machine learning model for triggering and ground settlement that has been applied to the Taipei Basin. Related work examines bidirectional shaking and the response spectrum at liquefied sites. Yu-Wei has also taken part in reconnaissance after earthquakes in Taiwan and Haiti and co-authored the resulting reconnaissance papers."
+      - "Whether liquefaction will be triggered in the free field can be estimated reasonably well, but performance-based design needs the consequence: how much the ground and a building will settle. The group develops simplified models that link triggering analysis with engineering demand parameters."
+      - "These include probabilistic settlement models for low-rise buildings, an energy-based framework for ground settlement, and <span class=\"nowrap\">Liq-EBM</span>, an explainable machine learning model for triggering and ground settlement. Related work examines bidirectional shaking and the response spectrum at liquefied sites. <span class=\"nowrap\">Yu-Wei</span> has also joined reconnaissance after earthquakes in Taiwan and Haiti and co-authored the resulting papers."
+    figures:
+      - file: "liquefaction-case-histories.jpg"
+        width: 926
+        height: 1006
+        number: "Fig. 10"
+        pub: hwang-etal-2027-sdee
+        manuscript: 2026
+        caption: "Field case histories with curves of equal liquefaction probability (15, 50 and 85%). The energy-based framework classified 83.3% of its 215 calibration cases correctly."
+        alt: "Scatter plot of red liquefied and green non-liquefied sites by blow count and Arias intensity, crossed by three steep curves for 85, 50 and 15 percent probability of liquefaction."
+      - file: "chi-chi-settlement-probability.jpg"
+        width: 1400
+        height: 890
+        number: "Fig. 15"
+        pub: hwang-etal-2027-sdee
+        manuscript: 2026
+        caption: "Predicted probability of exceeding a given ground settlement at two sites of the 1999 Chi-Chi earthquake. The mean predictions (dots) fall within the observed ranges (shaded); only these two sites were compared."
+        alt: "Line chart of exceedance probability against settlement. A blue and an orange S-shaped curve fall from 100 to 0 percent through shaded bands of observed settlement between 10 and 25 cm."
     findings:
-      - text: "A probabilistic energy-based framework, with its total model uncertainty calibrated against a database of 215 field case histories, classified liquefaction triggering with an overall accuracy of 83.3% and provides the full distribution of ground settlement for a given seismic demand."
+      - text: "A probabilistic energy-based framework, with its total model uncertainty calibrated against 215 field case histories, classified liquefaction triggering with an overall accuracy of 83.3% and provides the full distribution of ground settlement for a given seismic demand."
         cite: "Hwang et al., 2027"
         pub: hwang-etal-2027-sdee
       - text: "Liq-EBM, based on the Explainable Boosting Machine, evaluates liquefaction triggering from six commonly available inputs and was applied to the Taipei Basin to illustrate regional mapping of settlement damage."
         cite: "Hwang et al., 2026, Nat. Hazards"
         pub: hwang-etal-2026-nathaz
-      - text: "For low-rise buildings with shallow foundations on liquefiable sites, cumulative absolute velocity was identified as the optimal intensity measure for a probabilistic settlement model."
+      - text: "For low-rise buildings on shallow foundations at liquefiable sites, cumulative absolute velocity was identified as the optimal intensity measure for a probabilistic settlement model."
         cite: "Hwang et al., 2026, BEGE"
         pub: hwang-etal-2026-bege
-      - text: "Three-dimensional nonlinear site response analyses, validated with a free-field centrifuge test and the downhole array at the Lotung site, were used to propose a modified bidirectional shaking factor for liquefaction triggering evaluation."
+      - text: "Three-dimensional nonlinear site response analyses, validated with a free-field centrifuge test and the Lotung downhole array, were used to propose a modified bidirectional shaking factor for liquefaction triggering evaluation."
         cite: "Yang et al., 2026"
         pub: yang-etal-2026-bee
     pubs: [hwang-etal-2027-sdee, hwang-etal-2026-nathaz, hwang-etal-2026-bege, yang-etal-2026-bee, tsai-kan-hwang-2024-bee, hwang-etal-2022-jgge-settlement-model, tsai-hwang-lu-2020-acta]
@@ -103,18 +161,35 @@ themes:
     illus: offshore
     title: "Offshore wind turbine foundations on liquefiable seabed"
     short_title: "Offshore wind turbine foundations"
-    one_liner: "Seismic performance of monopile and tripod suction bucket foundations on layered liquefiable seabed, under pulse-like motions combined with environmental loads."
+    one_liner: "Seismic performance of monopile and tripod suction bucket foundations on layered liquefiable seabed, under combined pulse-like motions and environmental loads."
     summary:
-      - "Offshore wind farms off western Taiwan lie in a seismically active region, and the seabed commonly contains saturated sand layers with liquefaction potential. Using three-dimensional nonlinear finite element analyses, the group evaluates 5 MW offshore wind turbines on monopile and tripod suction bucket foundations in layered liquefiable soils."
-      - "The studies consider near-fault pulse-like motions, earthquake shaking combined with environmental loads (wind and waves for the monopile, wind for the tripod), and foundation geometry. A three-year project that began in 2026 extends this work to XXL monopiles through installation, operation and decommissioning."
+      - "Offshore wind farms off western Taiwan lie in a seismically active region where the seabed commonly contains saturated sand layers with liquefaction potential. Using three-dimensional nonlinear finite element analyses, the group evaluates 5&nbsp;MW turbines on monopile and tripod suction bucket foundations in layered liquefiable soils."
+      - "The studies consider near-fault pulse-like motions, earthquake shaking combined with environmental loads (wind and waves for the monopile, wind for the tripod), and foundation geometry. A three-year project begun in 2026 extends this work to XXL monopiles through installation, operation and decommissioning."
+    figures:
+      - file: "monopile-shear-strain.jpg"
+        width: 638
+        height: 756
+        number: "Fig. 8 (right part)"
+        pub: hwang-tiznado-2024-oe
+        manuscript: 2024
+        caption: "Simulated shear strain around a monopile after one pulse-like motion. Wind and wave loads added to the shaking (type B) left more residual strain along the pile than shaking alone (type A). The dotted line separates loose sand above from dense sand below."
+        alt: "Two colored cross-sections of a wind turbine monopile in sand after shaking. The red high-strain zone along the pile is much wider in the case with wind and wave loads."
+      - file: "tripod-bucket-motions.jpg"
+        width: 1387
+        height: 738
+        number: "Fig. 10"
+        pub: hwang-etal-2026-oe
+        manuscript: 2025
+        caption: "Simulated settlement and tilt of a turbine on tripod suction buckets. For the two motions compared, the pulse-like one (P) caused about six times the settlement of the non-pulse one (NP)."
+        alt: "Four line charts against time. Settlement and tilt stay small in the blue non-pulse case and grow much larger in the orange pulse-like case."
     findings:
-      - text: "For 5 MW turbines on monopiles in layered liquefiable sites, pile movements induced by extreme wind and wave loading biased the accumulation of permanent settlement across the foundation area, and ground motion velocity pulses increased the cyclic stress demand in the soil."
+      - text: "For 5&nbsp;MW turbines on monopiles at layered liquefiable sites, pile movements from extreme wind and wave loading biased the accumulation of permanent settlement across the foundation area, and velocity pulses in the ground motion increased the cyclic stress demand in the soil."
         cite: "Hwang & Tiznado, 2024"
         pub: hwang-tiznado-2024-oe
       - text: "Cumulative absolute velocity was identified as the optimum ground motion intensity measure for the permanent settlement and tilt of the monopile-supported turbine under extreme environmental loading."
         cite: "Hwang & Tiznado, 2024"
         pub: hwang-tiznado-2024-oe
-      - text: "For a 5 MW turbine on a tripod suction bucket foundation, and for the conditions considered, increasing the bucket diameter reduced both settlement and rotation, whereas increasing the embedment depth reduced settlement yet intensified rotation."
+      - text: "For a 5&nbsp;MW turbine on a tripod suction bucket foundation, and for the conditions considered, a larger bucket diameter reduced both settlement and rotation, whereas a greater embedment depth reduced settlement yet intensified rotation."
         cite: "Hwang et al., 2026, Ocean Eng."
         pub: hwang-etal-2026-oe
       - text: "Combined wind and earthquake loading produced greater system rotation than earthquake loading alone."
@@ -126,18 +201,35 @@ themes:
     illus: slopes
     title: "Seismic slopes, landslide dams and <span class=\"nowrap\">large-deformation</span> modeling"
     short_title: "Seismic slopes and large deformation"
-    one_liner: "How slopes deform during earthquakes, studied with finite element analysis, with work in progress on landslide deposits, natural dams and large-deformation modeling."
+    one_liner: "How slopes deform during earthquakes, studied with finite element analysis. Work on landslide deposits, natural dams and large-deformation modeling is under way."
     summary:
-      - "Seismic slope displacements are commonly estimated with sliding block analyses, which assume that movement occurs only on a predefined slip surface. Finite element analyses carried out with a collaborator at The University of Texas at Austin showed that the strains in shallow and deep sliding masses differ from this rigid block assumption."
-      - "Building on that result, the group is developing a numerical framework that combines the finite element and material point methods, so that ground failure can be followed from small deformations to large flow. Work on landslide deposits, natural dams and earthquake sequences is in progress or planned and is described under ongoing directions."
+      - "Seismic slope displacements are commonly estimated with sliding block analyses, which assume that movement occurs only on a predefined slip surface. Finite element analyses with a collaborator at The University of Texas at Austin showed that the strains in shallow and deep sliding masses differ from this rigid block assumption."
+      - "Building on that result, the group is developing a numerical framework that combines the finite element and material point methods to follow ground failure from small deformations to large flow. Work on landslide deposits, natural dams and earthquake sequences is in progress or planned (see ongoing directions)."
+    figures:
+      - file: "slope-displacement-strain.jpg"
+        width: 1211
+        height: 533
+        number: "Fig. 4 (lower part)"
+        pub: hwang-rathje-2023-sdee
+        manuscript: 2022
+        caption: "Simulated displacement (left) and shear strain (right) in two slopes after strong shaking. Strain localizes at depth for deep sliding and spreads more widely for shallow sliding. Dashed lines are pseudo-static slip surfaces."
+        alt: "Four colored cross-sections of slopes after shaking. The deep-sliding slope has a large moving mass above a thin strain band; the shallow-sliding slope has a wider, weaker strain zone."
+      - file: "slope-angle-ratio.jpg"
+        width: 1363
+        height: 588
+        number: "Fig. 13"
+        pub: hwang-rathje-2023-sdee
+        manuscript: 2022
+        caption: "Displacement of a 40° slope relative to a 20° slope with equal yield acceleration, for 27 ground motions. The ratio is above one for deep sliding and mostly below one for shallow sliding."
+        alt: "Two scatter plots against peak ground velocity. Blue points for deep sliding lie above a dashed line at one; red points for shallow sliding lie mostly below it."
     findings:
-      - text: "In two-dimensional nonlinear finite element models of soil slopes, deeper sliding masses experienced notable strain localization at the depth of the sliding mass, whereas shallow sliding masses experienced more distributed straining throughout the soil."
+      - text: "In two-dimensional nonlinear finite element models of soil slopes, deeper sliding masses showed notable strain localization at the depth of the sliding mass, whereas shallow ones showed more distributed straining throughout the soil."
         cite: "Hwang & Rathje, 2023"
         pub: hwang-rathje-2023-sdee
-      - text: "An increase in shear wave velocity or a decrease in slope height reduced displacements, with shear wave velocity having the more significant effect."
+      - text: "A higher shear wave velocity or a lower slope height reduced displacements, with shear wave velocity having the more significant effect."
         cite: "Hwang & Rathje, 2023"
         pub: hwang-rathje-2023-sdee
-      - text: "The computed deformation patterns were inconsistent with the sliding block assumptions commonly used in seismic slope stability analysis, which points to the need for slope displacement models developed from finite element simulations."
+      - text: "The computed deformation patterns were inconsistent with the sliding block assumptions common in seismic slope stability analysis, which points to the need for slope displacement models developed from finite element simulations."
         cite: "Hwang & Rathje, 2023"
         pub: hwang-rathje-2023-sdee
     pubs: [hwang-rathje-2023-sdee, hwang-rathje-2023-geocongress]
@@ -146,18 +238,27 @@ themes:
     illus: sciml
     title: "Scientific machine learning and data-driven geotechnics"
     short_title: "Scientific machine learning"
-    one_liner: "Explainable machine learning that turns large sets of simulations and field data into models engineers can inspect and use, with physics-based surrogate models in development."
+    one_liner: "Explainable machine learning that turns simulations and field data into models engineers can inspect and use. Physics-based surrogates are in development."
     summary:
-      - "Three-dimensional effective stress analyses are accurate but too costly to apply at a regional scale. The group therefore uses machine learning to carry the results of physics-based simulations and field case histories into fast predictive models, and it prefers models whose behavior can be inspected and checked against soil mechanics."
-      - "Published examples are Liq-EBM, an explainable model for liquefaction triggering and ground settlement, and machine learning settlement models for buildings on interbedded liquefiable sites, led by collaborators at the University of Colorado Boulder. Current work is directed at differentiable surrogate models for site response and at machine learning for site characterization."
+      - "Three-dimensional effective stress analyses are accurate but too costly at a regional scale. The group therefore uses machine learning to turn physics-based simulations and field case histories into fast predictive models, and prefers models whose behavior can be inspected and checked against soil mechanics."
+      - "Published examples are <span class=\"nowrap\">Liq-EBM</span>, an explainable model for liquefaction, and settlement models for interbedded liquefiable sites, led by collaborators at the University of Colorado Boulder. Current work targets differentiable surrogate models for site response and machine learning for site characterization."
+    figures:
+      - file: "liq-ebm-feature-importance.svg"
+        width: 1000
+        height: 520
+        number: "Fig. 2"
+        pub: hwang-etal-2026-nathaz
+        redrawn: true
+        caption: "Importance of the six inputs in the explainable Liq-EBM model. Penetration resistance and peak ground acceleration matter most."
+        alt: "Horizontal bar chart of six model inputs. The bars for penetration resistance (2.70) and peak ground acceleration (2.51) are more than three times as long as those for groundwater depth, fines content, depth of the critical layer and earthquake magnitude."
     findings:
-      - text: "Liq-EBM applies the Explainable Boosting Machine to liquefaction triggering with six commonly available inputs. A companion model for maximum shear strain, developed from numerical simulations and validated with a case history database, provides estimates of liquefaction-induced ground settlement."
+      - text: "Liq-EBM applies the Explainable Boosting Machine to liquefaction triggering with six commonly available inputs. A companion model for maximum shear strain, developed from numerical simulations and validated with a case history database, estimates liquefaction-induced ground settlement."
         cite: "Hwang et al., 2026, Nat. Hazards"
         pub: hwang-etal-2026-nathaz
-      - text: "Machine learning based settlement models were developed for shallow-founded structures on interbedded liquefiable sites, including sites treated with dense granular columns."
+      - text: "Machine learning settlement models were developed for shallow-founded structures on interbedded liquefiable sites, including sites treated with dense granular columns."
         cite: "Bessette et al., 2025"
         pub: bessette-etal-2025-jgge
-      - text: "A probabilistic model factor derived from Bayesian inference quantifies the uncertainty of a simplified procedure, built on a numerical database, for ground treated with in-ground structural walls."
+      - text: "A probabilistic model factor from Bayesian inference quantifies the uncertainty of a simplified procedure, built on a numerical database, for ground treated with in-ground structural walls."
         cite: "Hwang & Wang, 2025"
         pub: hwang-wang-2025-sdee
     pubs: [hwang-etal-2026-nathaz, bessette-etal-2025-jgge, hwang-wang-2025-sdee, hwang-dashti-2023-geocongress-ml]
@@ -165,54 +266,54 @@ themes:
 # -----------------------------------------------------------------------------
 # Ongoing directions (cards). Keep these qualitative: no unpublished numbers.
 # -----------------------------------------------------------------------------
-ongoing_intro: "These directions are in progress or planned. They are described without results, which will be reported when the work is published."
+ongoing_intro: "These directions are in progress or planned. Results will be reported when the work is published."
 ongoing:
   - area: "Earthquake engineering"
     title: "Building clusters under near-fault motions"
-    text: "Additional centrifuge and shaking table tests are planned to extend the experimental database on building clusters and improved ground, following projects on low-rise building clusters on near-fault liquefiable ground."
+    text: "Additional centrifuge and shaking table tests are planned to extend the experimental database on building clusters and improved ground, following projects on low-rise clusters on near-fault liquefiable ground."
   - area: "Earthquake engineering"
     title: "Earthquake sequences"
     text: "How repeated shaking, as in the 2024 Hualien earthquake sequence, accumulates deformation in slopes and at liquefiable sites."
   - area: "Earthquake engineering"
     title: "Landslide deposits and natural dams"
-    text: "Shaking table tests, flume experiments and material point simulations that are intended to clarify how landslide deposits and natural dams fail under shaking, and how the resulting flows load structures downstream."
+    text: "Shaking table tests, flume experiments and material point simulations, intended to clarify how landslide deposits and natural dams fail under shaking, and how structures downstream are loaded by the resulting flows."
   - area: "Computation and learning"
     title: "Two-phase material point method"
-    text: "A GPU-parallel solver that carries soil and water on separate material points, so that earthquake-induced deformation can be followed from first yielding into large flow."
+    text: "A GPU-parallel solver that carries soil and water on separate material points, to follow deformation caused by earthquakes from first yielding to large flow."
   - area: "Computation and learning"
     title: "Differentiable surrogate models for site response"
-    text: "A trusted reference model, a differentiable finite element engine and a fast neural surrogate are combined, with the aim of inferring what happens at depth from records at the surface."
+    text: "A trusted reference model, a differentiable finite element engine and a fast neural surrogate are combined, with the aim of inferring what happens at depth from surface records."
   - area: "Computation and learning"
     title: "Liq-EBM for shear wave velocity and CPT data"
     text: "Extending the explainable liquefaction model from SPT-based inputs to shear wave velocity and cone penetration test data."
   - area: "Computation and learning"
     title: "Machine learning for site characterization"
-    text: "Surrogate models and gradient-based inversion are being developed for waveforms and site investigation signals, with attention to uncertainty and range of applicability. This is paired with laboratory work on basic soil properties."
+    text: "Surrogate models and gradient-based inversion for waveforms and site investigation signals (in development), with attention to uncertainty and range of applicability. Paired with laboratory work on basic soil properties."
   - area: "Infrastructure"
     title: "Offshore foundations and anchors"
-    text: "XXL monopiles for offshore wind turbines through installation, operation and decommissioning, together with large-deformation simulation, 1-g model tests and anchor systems."
+    text: "XXL monopiles for offshore wind turbines, from installation and operation to decommissioning, with large-deformation simulation, <span class=\"nowrap\">1-g</span> model tests and anchor systems."
   - area: "Infrastructure"
     title: "Large underground caverns"
-    text: "Staged excavation, support and seismic response of large underground caverns, simulated with strain-softening rock models developed in the group."
+    text: "Staged excavation, support and seismic response of large caverns, simulated with strain-softening rock models developed in the group."
   - area: "Infrastructure"
     title: "Embankments on soft ground"
-    text: "Ground improvement based on the soil arching effect, intended to limit the seismic response of sandy embankments on soft ground. A collaborative project."
+    text: "Ground improvement based on soil arching, intended to limit the seismic response of sandy embankments on soft ground. A collaborative project."
   - area: "New fields"
     title: "Low-carbon geomaterials"
-    text: "Rice husk biochar as a partial replacement for cement, compared with alternatives at equal engineering performance through life-cycle assessment."
+    text: "Rice husk biochar as a partial cement replacement, compared with alternatives at equal engineering performance by life-cycle assessment."
   - area: "New fields"
     title: "Space geotechnics"
-    text: "The densification of lunar regolith under long-duration moonquake shaking. Work on regolith behavior under reduced gravity is planned."
+    text: "Densification of lunar regolith under long-duration moonquake shaking. Work on regolith behavior under reduced gravity is planned."
 
 # -----------------------------------------------------------------------------
-methods_intro: "The same problem is usually approached from more than one side, so that models can be checked against tests or case histories."
+methods_intro: "Each problem is usually approached from more than one side, so that models can be checked against tests or case histories."
 methods:
   - title: "Fully coupled 3D finite element analysis"
     text: "Nonlinear dynamic analysis of soil, foundation and structure as one system in OpenSees, with soil models calibrated against cyclic laboratory tests and centrifuge experiments."
   - title: "Centrifuge modeling"
     text: "Tests on single buildings and building groups on liquefiable ground."
   - title: "Shaking table tests"
-    text: "1-g tests on soil-pile-structure systems. Larger tests on landslide deposits and natural dams, with digital image correlation, are in progress."
+    text: "<span class=\"nowrap\">1-g</span> tests on soil-pile-structure systems. Larger tests on landslide deposits and natural dams, with digital image correlation, are in progress."
   - title: "Large-deformation methods"
     text: "Material point method and coupled Eulerian-Lagrangian simulation for flow-like failure and foundation installation (in development)."
   - title: "Probabilistic modeling"
@@ -222,11 +323,11 @@ methods:
   - title: "Post-earthquake reconnaissance"
     text: "Case histories from the 2016 Meinong, 2018 and 2024 Hualien and 2022 Chihshang earthquakes in Taiwan, and the 2021 Nippes earthquake in Haiti."
 
-funding_text: "The group's research is funded mainly by the National Science and Technology Council (NSTC) of Taiwan. Current projects include a three-year study of XXL monopile foundations for offshore wind turbines, and a collaborative project on liquefaction mechanisms and soil-structure interaction in which Yu-Wei is a co-principal investigator."
+funding_text: "The group is funded mainly by the National Science and Technology Council (NSTC) of Taiwan. Current projects include a three-year study of XXL monopile foundations for offshore wind turbines, and a collaborative project on liquefaction mechanisms and soil-structure interaction with <span class=\"nowrap\">Yu-Wei</span> as co-principal investigator."
 collaborations:
   - title: "International"
     text: "University of Colorado Boulder, The University of Texas at Austin, Pontificia Universidad Católica de Chile and KAIST."
   - title: "In Taiwan"
-    text: "National Center for Research on Earthquake Engineering, National Central University, National Chung Hsing University and National Ilan University."
+    text: "National Center for Research on Earthquake Engineering, National Chung Hsing University, National Central University and National Ilan University."
   - title: "Professional bodies"
     text: "ISSMGE Technical Committees TC203 and TC305, and the Taiwan Geotechnical Society."

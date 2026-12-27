@@ -44,9 +44,31 @@ description: "Research themes of the Geohazard and GeoAI Research Lab: seismic i
   <div class="container">
     {%- for t in r.themes %}
     <article class="theme" id="{{ t.id }}">
-      <div class="theme-figure">
-        {%- assign f = 'illus/' | append: t.illus | append: '.svg' -%}
-        {% include {{ f }} %}
+      <div class="theme-side">
+        <div class="theme-figure">
+          {%- assign f = 'illus/' | append: t.illus | append: '.svg' -%}
+          {% include {{ f }} %}
+        </div>
+        {%- if t.figures and t.figures != empty %}
+        <div class="results">
+          {%- for fig in t.figures %}
+          {%- assign src = all_pubs | where: "key", fig.pub | first %}
+          {%- assign short_end = src.short | slice: -1 %}
+          {%- capture stop %}{% unless short_end == '.' %}.{% endunless %}{% endcapture %}
+          <figure class="result">
+            <a class="result-link" href="assets/img/research/{{ fig.file }}" data-lightbox data-caption="{{ fig.caption | escape_once }} ({% if fig.redrawn %}drawn from the values in {% endif %}{{ fig.number | escape }}, {{ src.short | escape }})">
+              <img src="assets/img/research/{{ fig.file }}" alt="{{ fig.alt | escape_once }}" width="{{ fig.width }}" height="{{ fig.height }}" style="--r:{{ fig.width }}/{{ fig.height }}" loading="lazy" decoding="async">
+            </a>
+            <figcaption>{{ fig.caption }} <span class="result-source">
+              {%- if fig.redrawn %}Drawn from the values in <span class="nowrap">{{ fig.number }}</span>, <a href="https://doi.org/{{ src.doi }}">{{ src.short }}</a>{{ stop }}
+              {%- else %}<span class="nowrap">{{ fig.number }}</span>, <a href="https://doi.org/{{ src.doi }}">{{ src.short }}</a>{{ stop }}
+              {%- if fig.manuscript %} Accepted manuscript, <span class="nowrap">© {{ fig.manuscript }}</span>, <a class="nowrap" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.{% endif %}
+              {%- endif -%}
+            </span></figcaption>
+          </figure>
+          {%- endfor %}
+        </div>
+        {%- endif %}
       </div>
       <div class="theme-text">
         <span class="theme-number">Theme {{ forloop.index | prepend: '0' }}</span>

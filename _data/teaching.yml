@@ -7,30 +7,30 @@
 # tools          interactive web applications ("url" = live page, "repo" = code)
 # =============================================================================
 
-intro: "Courses at National Taiwan University range from the required undergraduate course in soil mechanics to graduate courses that combine laboratory testing with computation. Each course ties theory to something students can run, measure or build themselves."
+intro: "Courses at National Taiwan University range from required undergraduate soil mechanics to graduate courses that combine laboratory testing with computation. Each course ties theory to something students can run, measure or build themselves."
 
 courses:
   - name: "Soil Mechanics"
     level: "Undergraduate, required"
     language: "Chinese 2025 · English 2026"
-    description: "Organized around the effective stress principle, the course covers soil classification and compaction, seepage, stress distribution, consolidation and shear strength. It ends with a finite element exercise and a final report in which students compare numerical and laboratory results."
+    description: "Organized around the effective stress principle, the course covers soil classification and compaction, seepage, stress distribution, consolidation and shear strength. It ends with a finite element exercise and a final report comparing numerical and laboratory results."
     terms: "Spring 2025 · Spring 2026"
 
   - name: "Soil Dynamics"
     level: "Senior undergraduate and graduate"
     language: "Taught in English"
-    description: "Starts from vibration and wave propagation theory, continues with dynamic soil properties, liquefaction and seismic slope response, and ends with an experimental project on a small shaking table built for the course, in which students take measurements with smartphones and video."
+    description: "Starts from vibration and wave propagation theory, continues with dynamic soil properties, liquefaction and seismic slope response, and ends with an experimental project on a small shaking table built for the course, with students taking measurements by smartphone and video."
     terms: "Fall 2024 · Fall 2025 · Fall 2026"
 
   - name: "Experimental and Computational Soil Mechanics"
     level: "Graduate"
     language: "In Chinese, English materials"
-    description: "Student groups carry out weekly laboratory tests, from index properties to direct shear, oedometer and triaxial tests, and feed the measured parameters into computational projects: a discrete element simulation, the seismic response of a clay slope, and simulation of centrifuge tests on liquefiable sloping ground."
+    description: "Student groups run weekly laboratory tests, from index properties to direct shear, oedometer and triaxial tests, and use the measured parameters in computational projects: a discrete element simulation, the seismic response of a clay slope, and simulation of centrifuge tests on liquefiable sloping ground."
     terms: "Fall 2026 (new course)"
 
   - name: "Geotechnical Engineering Seminar"
     level: "Graduate, required"
-    description: "Speakers from academia, consulting firms and the energy industry present current practice, and students review papers related to their research in order to define their thesis topics early."
+    description: "Speakers from academia, consulting firms and the energy industry present current practice, and students review papers related to their research to define their thesis topics early."
     terms: "Spring 2025"
 
   - name: "Civil Engineering Design Practice"
@@ -55,7 +55,7 @@ other_courses:
 project:
   eyebrow: "In the laboratory"
   title: "Soil Dynamics final project"
-  text: "The course ends with an experimental project on a small shaking table built for the course. Students run model tests on saturated sand and record them with smartphones and video."
+  text: "For the final project, students run model tests on saturated sand on a small shaking table built for the course, and record them with smartphones and video."
   videos:
     - file: "shaking-table-project-1.mp4"
       poster: "shaking-table-project-1.jpg"
@@ -72,7 +72,7 @@ project:
       alt: "Video: a three-story model frame standing on saturated sand shakes on the shaking table while smartphones record it; the frame leans and finally falls over."
       caption: "A model building on saturated sand, recorded with smartphones."
 
-tools_intro: "These browser-based applications were written for in-class exercises. They run in a web browser with nothing to install, and they are openly available online."
+tools_intro: "These applications were written for in-class exercises. They run in a web browser with nothing to install and are openly available."
 tools_link: ""
 
 tools:
@@ -114,7 +114,7 @@ tools:
 
   - name: "2D Site Response and Soil-Structure Interaction"
     course: "Soil Dynamics"
-    description: "A plane strain, nonlinear finite element model of a layered deposit carrying a frame building. Change the ground, the building or the shaking, and watch where the motion is amplified."
+    description: "A plane strain, nonlinear finite element model of a layered deposit carrying a frame building. Change the ground, building or shaking, and watch where the motion is amplified."
     url: "https://yuweihwangntu-rgb.github.io/soil-dynamics-ssi/"
     repo: "https://github.com/yuweihwangntu-rgb/soil-dynamics-ssi"
 

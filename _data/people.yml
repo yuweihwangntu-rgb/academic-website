@@ -14,7 +14,7 @@
 # and add "degree" and "year".
 # =============================================================================
 
-intro: "The Geohazard and GeoAI Research Lab is part of the Geotechnical Engineering Division of the Department of Civil Engineering at National Taiwan University. Students in the group work on experiments, numerical modeling and machine learning, often on the same problem."
+intro: "The Geohazard and GeoAI Research Lab is part of the Geotechnical Engineering Division of the Department of Civil Engineering at National Taiwan University. Students work on experiments, numerical modeling and machine learning, often on the same problem."
 
 phd:
   - name: "Cheng-Hsu Yang"
@@ -85,8 +85,8 @@ alumni:
 # "Join the group" panel (home page and Lab Members page)
 join:
   headline: "Bring the problem you want to solve. We will find the method together."
-  text: "Earthquakes, landslides, underground caverns, offshore foundations, low-carbon materials, even the surface of the Moon: they all come down to one question, how the ground will respond. Prospective M.S. and Ph.D. students who are curious about that question are welcome to get in touch."
-  how: "To ask about joining, send an email with your CV, your transcripts and a few lines about the problem you would like to work on. Admission to the graduate program is handled by the Department of Civil Engineering at National Taiwan University."
+  text: "Earthquakes, landslides, underground caverns, offshore foundations, low-carbon materials, even the surface of the Moon: they all come down to one question, how the ground will respond. Prospective M.S. and Ph.D. students curious about that question are welcome to get in touch."
+  how: "To ask about joining, send an email with your CV, transcripts and a few lines about the problem you would like to work on. Graduate admission is handled by the Department of Civil Engineering at National Taiwan University."
   principles:
     - title: "One clear topic"
       text: "Each student works on a defined part of a research project, with its own milestones. The topic is settled early."
@@ -96,7 +96,7 @@ join:
       text: "People who run tests analyze their own data, and people who write code spend time in the laboratory."
 
 # "After graduation" list on the Lab Members page
-careers_intro: "The training combines laboratory work, numerical modeling and data analysis, which opens several paths after graduation."
+careers_intro: "Training in laboratory work, numerical modeling and data analysis opens several paths after graduation."
 careers:
   - title: "Engineering practice"
     text: "Geotechnical and structural consulting, underground and tunnel design, offshore wind development and foundation design, ground improvement and low-carbon materials."

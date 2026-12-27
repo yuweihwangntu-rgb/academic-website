@@ -18,7 +18,7 @@
 | 姓名、職稱、Email、個人簡介、外部連結 | `_data/profile.yml` |
 | 首頁的最新消息 | `_data/news.yml` |
 | 著作目錄 | `_data/publications.yml` |
-| 研究主題與進行中的方向 | `_data/research.yml` |
+| 研究主題、研究成果圖與進行中的方向 | `_data/research.yml`，圖檔放在 `assets/img/research/` |
 | 研究室成員與畢業生 | `_data/people.yml`，照片放在 `assets/img/people/` |
 | 研究室活動相簿（Lab life） | `_data/gallery.yml`，照片放在 `assets/img/lab-life/` |
 | 課程、課程專題影片、教學工具、推廣活動 | `_data/teaching.yml`，影片放在 `assets/video/` |
@@ -48,6 +48,33 @@
 ```
 
 頁面會自動依年份排序，首頁的論文篇數也會自動更新。
+
+### 新增或更換研究成果圖
+
+Research 頁面每個主題的示意圖下方，會列出 `_data/research.yml` 裡該主題 `figures:` 底下的圖。
+
+1. 先確認出版社允許把圖放在個人網站上（見本節最後的說明），再把圖檔上傳到 `assets/img/research/`。圖寬約 1000 到 1400 像素即可，檔名請用英文小寫與連字號。
+2. 在該主題的 `figures:` 底下加一段：
+
+```yaml
+      - file: "my-figure.jpg"
+        width: 1400                # 圖檔的寬與高（像素）
+        height: 900
+        number: "Fig. 7"           # 論文中的圖號；只取一部分時寫成 "Fig. 7 (upper part)"
+        pub: hwang-yang-2026-sdee  # publications.yml 裡該論文的代號，會自動產生 DOI 連結
+        manuscript: 2025           # 圖取自作者的接受稿（Elsevier）；填論文首頁 © 後面的年份
+        caption: "One or two sentences that say what the figure shows."
+        alt: "A short description of the picture for screen readers."
+```
+
+如果圖是用論文中已發表的數值重新畫的，把 `manuscript: 2025` 換成 `redrawn: true`。要移除一張圖，刪掉那一段和對應的圖檔即可。
+
+圖的使用規定（2026 年 12 月查閱，日後請以出版社網站為準）：
+
+- **Elsevier（SDEE、Ocean Engineering 等）**：作者可以把接受稿（accepted manuscript，自己的 Word 或 LaTeX 版本）放在個人、非商業的網站上，並附上 DOI 連結與 CC BY-NC-ND 4.0 授權標示。網站上的圖就是依這一條，取自接受稿、不做修改。請不要使用出版社排版後 PDF 裡的圖。
+- **ASCE（JGGE 等）**：放單張圖需要先向出版社申請許可。
+- **Springer（Acta Geotechnica、Natural Hazards 等）**：規定不夠明確，建議先詢問出版社，或用已發表的數值重新畫圖。
+- 圖中如果有別人的照片、地圖或圖表，要另外取得對方同意。尚未發表的結果請不要放。
 
 ### 新增一則消息
 
@@ -184,4 +211,4 @@ repository 公開之後，裡面所有檔案和修改紀錄都是公開的，所
 - 計畫金額與計畫編號、教學評量分數
 - 尚未發表的研究數據與結果
 - 學生的學號、Email，以及未經本人同意的照片
-- 論文全文 PDF 與期刊論文中的圖（著作權屬於出版社），請用 DOI 連結
+- 論文全文 PDF（請用 DOI 連結），以及出版社沒有允許放在個人網站上的論文圖（見「新增或更換研究成果圖」）

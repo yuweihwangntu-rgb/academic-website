@@ -70,4 +70,7 @@ Text and the lab logo: © Yu-Wei Hwang and the Geohazard and GeoAI Research Lab.
 Photographs of people belong to the people shown or to their photographers. Please do not reuse them.
 Fonts: Inter, Source Serif 4 and IBM Plex Mono, under the SIL Open Font License 1.1
 (see `assets/fonts/LICENSE.txt`). The diagrams on the Research page were drawn for this site.
+Result figures in `assets/img/research/`: from the accepted manuscripts of the papers named under each figure
+([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)), except `liq-ebm-feature-importance.svg`, which was
+drawn for this site from published values.
 World map outline: [Natural Earth](https://www.naturalearthdata.com/), public domain. `count.js`: GoatCounter, ISC License.

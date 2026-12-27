@@ -102,8 +102,8 @@
     b.addEventListener('click', function () { window.print(); });
   });
 
-  /* ----- Photo viewer for the lab life gallery -----
-     Without this script each photo link simply opens the picture itself. */
+  /* ----- Viewer for the lab life photos and the research figures -----
+     Without this script each link simply opens the picture itself. */
   var shots = Array.prototype.slice.call(document.querySelectorAll('a[data-lightbox]'));
   if (shots.length && typeof window.HTMLDialogElement === 'function') {
     var viewer = null;
@@ -122,12 +122,12 @@
       var icon = function (name) { return '<svg class="icon" aria-hidden="true"><use href="#' + name + '"/></svg>'; };
       viewer = document.createElement('dialog');
       viewer.className = 'lightbox';
-      viewer.setAttribute('aria-label', 'Photo viewer');
+      viewer.setAttribute('aria-label', 'Image viewer');
       viewer.innerHTML =
         '<figure><img alt=""><figcaption aria-live="polite" aria-atomic="true"><span class="lightbox-caption"></span><span class="lightbox-count"></span></figcaption></figure>' +
-        '<button type="button" class="lightbox-prev" aria-label="Previous photo">' + icon('i-arrow') + '</button>' +
-        '<button type="button" class="lightbox-next" aria-label="Next photo">' + icon('i-arrow') + '</button>' +
-        '<button type="button" class="lightbox-close" aria-label="Close photo viewer">' + icon('i-close') + '</button>';
+        '<button type="button" class="lightbox-prev" aria-label="Previous image">' + icon('i-arrow') + '</button>' +
+        '<button type="button" class="lightbox-next" aria-label="Next image">' + icon('i-arrow') + '</button>' +
+        '<button type="button" class="lightbox-close" aria-label="Close image viewer">' + icon('i-close') + '</button>';
       document.body.appendChild(viewer);
       viewerImg = viewer.querySelector('img');
       viewerCaption = viewer.querySelector('.lightbox-caption');
