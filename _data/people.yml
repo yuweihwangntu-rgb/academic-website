@@ -28,6 +28,9 @@ phd:
     photo: "joseph-chou.jpg"
   - name: "Ying Cheng"
     role: "Ph.D. student"
+  - name: "Chi-Chang Chen"
+    role: "Ph.D. student"
+    photo: "chi-chang-chen.jpg"
 
 ms:
   - name: "Chuan-Ning Wu"
@@ -39,8 +42,6 @@ ms:
   - name: "Yun-Chen Liang"
     role: "M.S. student"
     photo: "yun-chen-liang.jpg"
-  - name: "Chi-Chang Chen"
-    role: "M.S. student"
   - name: "Wei-Chung Chao"
     role: "M.S. student"
   - name: "Chien-Hsiang Hsu"
