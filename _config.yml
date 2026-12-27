@@ -17,7 +17,7 @@ lang: en
 # Visitor count and world map in the footer. Put the account name of the free
 # GoatCounter account here (the part before .goatcounter.com).
 # Leave it empty ("") to switch off both the counting and the map.
-goatcounter: ""
+goatcounter: "yuweihwang"
 
 # This site has its own design, so GitHub's default theme is switched off.
 theme: null
