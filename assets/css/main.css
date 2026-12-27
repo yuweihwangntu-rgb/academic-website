@@ -425,6 +425,7 @@ a.chip:hover { border-color: var(--accent); color: var(--accent-ink); }
 }
 .section-head h2 { margin: 0; }
 .section-head p { margin: 0; max-width: 62ch; color: var(--ink-2); }
+.section-head p.is-wide { max-width: none; }
 .section-head .eyebrow { margin-bottom: 0.7rem; color: var(--accent-ink); }
 
 /* ---------- Hero (home) ---------- */
@@ -751,8 +752,7 @@ sub, sup { line-height: 0; }
 /* ---------- Page header (inner pages) ---------- */
 .page-head { position: relative; overflow: hidden; padding-block: clamp(44px, 6vw, 80px) clamp(36px, 5vw, 60px); border-bottom: 1px solid var(--line); }
 .page-head .container { position: relative; z-index: 1; }
-.page-head h1 { font-size: clamp(2.3rem, 4.6vw, 3.5rem); max-width: 20ch; }
-.page-head .lead { max-width: 68ch; }
+.page-head h1 { font-size: clamp(2.3rem, 4.6vw, 3.5rem); }
 .page-head .hero-wave { height: 80px; bottom: 0; opacity: 0.7; }
 @media (max-width: 860px) {
   .page-head .hero-wave { height: 52px; }
