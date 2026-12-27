@@ -139,7 +139,7 @@ Teaching 頁面的「Soil Dynamics final project」區塊由 `_data/teaching.yml
 
 ### 頁尾的造訪次數與世界地圖
 
-數字來自免費的 [GoatCounter](https://www.goatcounter.com/)，每天凌晨自動更新一次，平常不需要做任何事。同一位訪客在 8 小時內不論看幾頁都只算一次，也不使用 cookie。GoatCounter 是用 IP 位址加上瀏覽器來判斷是不是同一位訪客，所以換裝置或換網路會重複計算，多人共用同一個對外 IP 時則可能只算一次，數字請當作概估。
+數字來自免費的 [GoatCounter](https://www.goatcounter.com/)，每天自動更新一次（排在凌晨，但 GitHub 常會晚幾個小時，可能到早上才更新），平常不需要做任何事。同一位訪客在 8 小時內不論看幾頁都只算一次，也不使用 cookie。GoatCounter 是用 IP 位址加上瀏覽器來判斷是不是同一位訪客，所以換裝置或換網路會重複計算，多人共用同一個對外 IP 時則可能只算一次，數字請當作概估。
 
 第一次設定：
 
@@ -148,7 +148,7 @@ Teaching 頁面的「Soil Dynamics final project」區塊由 `_data/teaching.yml
 3. 在這個 repository 的 **Settings**，左側選 **Secrets and variables**，再選 **Actions**，按 **New repository secret**。Name 填 `GOATCOUNTER_TOKEN`，Secret 貼上剛才的 token。token 等於密碼，請不要寫進任何檔案。
 4. 在 `_config.yml` 的 `goatcounter:` 填入帳號名稱（網址 `.goatcounter.com` 前面那一段）。
 
-設定完成後，頁尾不會馬上出現數字：要先有人造訪網站，再等到下一次更新（隔天凌晨）才會顯示。想早點確認，可以自己打開網站看一頁，過一分鐘後再依下面的方式手動更新。
+設定完成後，頁尾不會馬上出現數字：要先有人造訪網站，再等到下一次更新（通常是隔天早上）才會顯示。想早點確認，可以自己打開網站看一頁，過一分鐘後再依下面的方式手動更新。
 
 其他：
 
