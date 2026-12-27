@@ -444,19 +444,6 @@ conference:
     lead: true
     short: "Hwang & Dashti (2024), 8ICEGE"
 
-  - key: yang-etal-2024-8icege
-    year: 2024
-    authors: ["Yang, C.-H.", "Hwang, Y.-W.", "Zhang, W.", "Chang, D.-W.", "Yang, K.-H."]
-    title: "Influence of bidirectional shaking on pore water pressure generation for liquefaction triggering evaluation"
-    venue: "8th International Conference on Earthquake Geotechnical Engineering (8ICEGE), Japanese Geotechnical Society Special Publication"
-    volume: "10"
-    issue: "32"
-    pages: "1218–1223"
-    location: "Osaka, Japan"
-    doi: "10.3208/jgssp.v10.OS-21-04"
-    lead: true
-    short: "Yang et al. (2024), 8ICEGE"
-
   - key: hwang-dashti-2023-geocongress-ml
     year: 2023
     authors: ["Hwang, Y.-W.", "Dashti, S."]
