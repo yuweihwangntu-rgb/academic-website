@@ -64,9 +64,11 @@ def get(base, token, page, **extra):
             if error.code in (401, 403):
                 sys.exit(f"::error::GoatCounter refused the token ({error.code}). Create a new token with "
                          "'Read statistics' and save it as the GOATCOUNTER_TOKEN secret.")
-            if error.code in (400, 404):
-                sys.exit(f"::error::GoatCounter does not know this account ({error.code}). "
+            if error.code == 400:
+                sys.exit("::error::GoatCounter does not know this account (400). "
                          "Check 'goatcounter' in _config.yml.")
+            if error.code == 404:  # GoatCounter's answer until the first "visit" event has arrived
+                return {"total": 0, "stats": []}
             problem = f"HTTP {error.code}"
         except (OSError, ValueError, http.client.HTTPException) as error:
             problem = type(error).__name__
