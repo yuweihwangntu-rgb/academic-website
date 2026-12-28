@@ -89,7 +89,7 @@ Research 頁面每個主題的示意圖下方，會列出 `_data/research.yml` �
 
 ### 新增研究室成員
 
-打開 `_data/people.yml`，在 `phd:` 或 `ms:` 底下加一段：
+打開 `_data/people.yml`，在 `phd:`、`ms:` 或 `undergrad:`（專題生）底下加一段：
 
 ```yaml
   - name: "Firstname Lastname"

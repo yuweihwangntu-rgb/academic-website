@@ -56,6 +56,12 @@ ms:
     role: "M.S. student"
     photo: "feng-yu-wu.jpg"
 
+# Undergraduate project students (leave the list empty to hide the heading)
+undergrad:
+  - name: "Tzu-Yang Tseng"
+    role: "Undergraduate project student"
+    photo: "tzu-yang-tseng.jpg"
+
 alumni:
   - name: "Chen-Wei Sung"
     degree: "M.S."

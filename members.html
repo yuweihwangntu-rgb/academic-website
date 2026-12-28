@@ -51,6 +51,15 @@ description: "Current members and alumni of the Geohazard and GeoAI Research Lab
       {% include member.html m=m %}
       {%- endfor %}
     </ul>
+
+    {%- if people.undergrad and people.undergrad.size > 0 %}
+    <div class="subhead"><h3>Undergraduate project students</h3><span>{{ people.undergrad.size }}</span></div>
+    <ul class="members">
+      {%- for m in people.undergrad %}
+      {% include member.html m=m %}
+      {%- endfor %}
+    </ul>
+    {%- endif %}
   </div>
 </section>
 
