@@ -48,8 +48,10 @@ ms:
     role: "M.S. student"
   - name: "Chih-Ting Chen"
     role: "M.S. student"
+    photo: "chih-ting-chen.jpg"
   - name: "Feng-Yu Wu"
     role: "M.S. student"
+    photo: "feng-yu-wu.jpg"
 
 alumni:
   - name: "Chen-Wei Sung"
