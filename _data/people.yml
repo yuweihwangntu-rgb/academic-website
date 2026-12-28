@@ -61,6 +61,9 @@ undergrad:
   - name: "Tzu-Yang Tseng"
     role: "Undergraduate project student"
     photo: "tzu-yang-tseng.jpg"
+  - name: "You-Hua Chen"
+    role: "Undergraduate project student"
+    photo: "stick-cool.svg"
 
 alumni:
   - name: "Chen-Wei Sung"
