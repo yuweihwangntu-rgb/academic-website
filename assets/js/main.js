@@ -69,15 +69,10 @@
       groups.forEach(function (g) {
         var n = g.querySelectorAll('.pub:not([hidden])').length;
         g.hidden = !n;
-        // keep the "3 articles" note beside each year in step with the filter
-        var note = g.querySelector('.pub-year small');
-        if (note) {
-          if (!note._unit) { note._unit = note.textContent.replace(/^\s*\d+\s*/, '').replace(/s$/, ''); }
-          note.textContent = n + ' ' + note._unit + (n === 1 ? '' : 's');
-        }
       });
       sections.forEach(function (s) { s.hidden = !s.querySelector('.pub:not([hidden])'); });
-      if (count) { count.textContent = shown + (shown === 1 ? ' publication' : ' publications'); }
+      // a number only while searching or filtering, never the overall total
+      if (count) { count.textContent = shown === items.length ? '' : shown + (shown === 1 ? ' match' : ' matches'); }
       if (empty) { empty.hidden = shown !== 0; }
     };
 

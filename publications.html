@@ -5,13 +5,11 @@ permalink: /publications.html
 description: "Journal articles and conference papers by Yu-Wei Hwang and the Geohazard and GeoAI Research Lab, National Taiwan University, with DOI links."
 ---
 {%- assign pubs = site.data.publications -%}
-{%- assign lead = pubs.journal | where: "lead", true -%}
 
 <section class="page-head">
   <div class="container">
     <p class="eyebrow">Publications</p>
     <h1>Journal articles and conference papers</h1>
-    <p class="lead">{{ pubs.journal.size }} peer-reviewed journal articles and {{ pubs.conference.size }} conference papers. {{ lead.size }} of the journal articles were written as first or corresponding author. Titles link to the publisher's page through the DOI.</p>
   </div>
   <div class="hero-wave">{% include seismogram.html %}</div>
 </section>
@@ -43,7 +41,7 @@ description: "Journal articles and conference papers by Yu-Wei Hwang and the Geo
       {%- assign by_year = pubs.journal | group_by: "year" | sort: "name" | reverse %}
       {%- for g in by_year %}
       <div class="pub-group">
-        <h3 class="pub-year">{{ g.name }} <small>{{ g.items.size }} {% if g.items.size == 1 %}article{% else %}articles{% endif %}</small></h3>
+        <h3 class="pub-year">{{ g.name }}</h3>
         <ol class="pub-list">
           {%- for pub in g.items %}
           {% include pub.html pub=pub type="journal" h="h4" %}
@@ -58,7 +56,7 @@ description: "Journal articles and conference papers by Yu-Wei Hwang and the Geo
       {%- assign by_year_c = pubs.conference | group_by: "year" | sort: "name" | reverse %}
       {%- for g in by_year_c %}
       <div class="pub-group">
-        <h3 class="pub-year">{{ g.name }} <small>{{ g.items.size }} {% if g.items.size == 1 %}paper{% else %}papers{% endif %}</small></h3>
+        <h3 class="pub-year">{{ g.name }}</h3>
         <ol class="pub-list">
           {%- for pub in g.items %}
           {% include pub.html pub=pub type="conference" h="h4" %}
