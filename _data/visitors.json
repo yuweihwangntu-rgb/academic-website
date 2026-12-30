@@ -1,8 +1,9 @@
 {
   "since": "2026-12-27",
-  "updated": "2026-12-27",
-  "visits": 19,
+  "updated": "2026-12-30",
+  "visits": 39,
   "places": [
-    {"code": "TW", "visits": 19}
+    {"code": "TW", "visits": 38},
+    {"code": "DE", "visits": 1}
   ]
 }
